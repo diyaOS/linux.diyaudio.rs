@@ -4,7 +4,9 @@
 
 [Javni sajt](https://linux.diyaudio.rs/) · [Preuzmi ISO](https://linux.diyaudio.rs/preuzimanje/) · [Izrada sistema](https://github.com/diyaOS/diyaudio-linux) · [Izdanje R5.4](https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.4)
 
-Ovde je javna kopija sajta [linux.diyaudio.rs](https://linux.diyaudio.rs/). Svih 12 odeljaka možete da čitate na srpskom i engleskom. Kad promenite jezik, ostajete u istom odeljku.
+Ovde je javna kopija sajta [linux.diyaudio.rs](https://linux.diyaudio.rs/). Svih 13 odeljaka možete da čitate na srpskom i engleskom. Kad promenite jezik, ostajete u istom odeljku.
+
+[**Pismo AI-ju iz 2076. godine**](https://linux.diyaudio.rs/2076/) · [Tekst na GitHubu](https://github.com/diyaOS/diyaudio-linux/blob/main/docs/2076.md)
 
 ## Od fleša do prvog albuma
 
@@ -29,4 +31,4 @@ Ako je sve u redu, provera kontrolnih suma prolazi bez poruka. U pregledaču otv
 
 Stranice, pretraga, snimci ekrana i video rade iz kopije. Za spoljne izvore i preuzimanje sistema treba vam internet. Uz tekstove su navedeni autori, izvori i veze do originalnih rasprava.
 
-U korenu su isti fajlovi koje služi javni sajt. U `.github/` su ova dva uputstva i kontrolne sume za svih 148 javnih fajlova. Skripte za izradu ISO-a i dokumentacija distribucije su u [diyaOS/diyaudio-linux](https://github.com/diyaOS/diyaudio-linux).
+U korenu su isti fajlovi koje služi javni sajt. U `.github/` su ova dva uputstva i kontrolne sume za svih 150 javnih fajlova. Skripte za izradu ISO-a i dokumentacija distribucije su u [diyaOS/diyaudio-linux](https://github.com/diyaOS/diyaudio-linux).

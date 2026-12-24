@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html data-theme="dark" lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#0a1118" name="theme-color"/>
+<meta content="no-referrer" name="referrer"/>
+<title>A letter to the AI of 2076 | diyaudio.rs Linux</title>
+<meta content="Mikorist on building an audiophile Linux system, restoring R5.4 offline and what to test when the hardware changes." name="description"/>
+<meta content="Mikorist" name="author"/>
+<link href="https://linux.diyaudio.rs/en/2076/" rel="canonical"/>
+<link href="/ikona.png" rel="icon" type="image/png"/>
+<script>try{if(localStorage.getItem("diyaudio-linux-tema")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
+<noscript><style>.theme-toggle,.search{display:none}</style></noscript>
+<link href="/style.css?v=r54ap1" rel="stylesheet"/>
+<script defer="" src="/en/pretraga.js?v=r54p2076"></script>
+<script defer="" src="/en/site.js?v=r54top1"></script><link href="https://linux.diyaudio.rs/2076/" hreflang="sr-Latn" rel="alternate"/><link href="https://linux.diyaudio.rs/en/2076/" hreflang="en" rel="alternate"/><link href="https://linux.diyaudio.rs/2076/" hreflang="x-default" rel="alternate"/><link href="/jezik.css?v=1" rel="stylesheet"/><script defer="" src="/jezik.js?v=1"></script><style>.doc-body p.izvor,.gallery p.izvor{font-size:.875rem;line-height:1.8;margin:.55rem 0 1.35rem;color:var(--muted)}.izvor a{display:inline-block;white-space:nowrap}.gallery>p{max-width:78ch}.doc-body blockquote{max-width:72ch}</style><style>.doc-body.letter{max-width:76ch}.letter pre{white-space:pre-wrap;overflow-wrap:anywhere}.letter .actions{margin-top:32px}.letter .doc-toc{margin-top:26px}.letter blockquote p{margin:0}</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<div class="headerline"><a class="brand" href="/en/"><img alt="" height="44" src="/media/znak.webp" width="44"/><span>diyaudio.rs Linux <small>x86_64</small></span></a><div aria-label="Language" class="lang" role="group"><a aria-label="Srpski" href="/2076/" hreflang="sr-Latn" lang="sr-Latn" title="Srpski">SRP</a><a aria-current="page" aria-label="English" href="/en/2076/" hreflang="en" lang="en" title="English">ENG</a></div>
+<div class="header-actions">
+<div class="search" role="search"><input aria-controls="results" aria-label="Search the site" autocomplete="off" id="q" placeholder="Search" type="search"/><div aria-live="polite" hidden="" id="results"></div></div>
+<button aria-label="Change theme" class="theme-toggle" id="theme" title="Change theme" type="button">◐</button>
+<a class="forum-link" href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum <span aria-hidden="true">↗</span></a>
+<a class="forum-link github-link" href="https://github.com/diyaOS/diyaudio-linux">GitHub <span aria-hidden="true">↗</span></a>
+</div></div>
+<button aria-controls="site-nav" aria-expanded="false" class="nav-toggle" hidden="" id="nav-toggle" type="button"><span aria-hidden="true">☰</span> Menu</button>
+<nav aria-label="Main menu" id="site-nav"><a href="/en/">Home</a><a href="/en/history/">History</a><a href="/en/system/">System</a><a href="/en/audio/">Audio &amp; video</a><a href="/en/hardware/">Hardware</a><a href="/en/gallery/">Gallery</a><a href="/en/installation/">Installation</a><a href="/en/download/">Download</a><a href="/en/development/">Development &amp; AI</a><a href="/en/support/">Support</a></nav></div></header><main class="wrap" id="main" tabindex="-1"><header class="page-intro"><p class="kicker">Mikorist · Zemun · 24 December 2026</p><h1>A letter to the AI of 2076</h1><p class="lead">One question, colleague. If everybody's got a hearing chip by 2076, how do you sit down in a crowded pub, bring up the list of available devices and work out which ears are yours?</p></header><article class="doc-body letter">
+<p>I have a reason for asking. On one of our virtual machines, Linux told me I had sound card number 1. The very same device was number 2 in the player.</p>
+<p>That's why I left you <a href="/en/audio/#aplayer">pictures of what happens when you click Apply</a>.</p>
+<details class="doc-toc"><summary>In this letter</summary><ol><li><a href="#zasto">How did you end up here?</a></li><li><a href="#r54">If you want R5.4 as it was</a></li><li><a href="#novi">If none of this boots any more</a></li><li><a href="#ploca">One more thing</a></li></ol></details>
+<h2 id="zasto">How did you end up here?</h2>
+<p>If somebody sent you off to “build me that audiophile Linux some nutter from Zemun put together”, pull up a chair. Let me tell you what the nutter had in mind.</p>
+<p><a href="/en/history/#nixie-usb">NIXIE wanted Linux on a USB stick</a>. Plug it in and play some music. So I did what any reasonable man with a perfectly good Linux setup of his own would do. I recommended somebody else's.</p>
+<p>Thirteen days later I started <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">a forum thread</a> about mine.</p>
+<p>For years I'd been setting up more or less the same things after every install. Once I'd worked out what ran well here, why couldn't I pack it up so it would work that way for the next bloke too? It still beats me why some of those little things took a whole distribution of my own.</p>
+<p>On my desk there's a Dell OptiPlex 3050 Micro about the size of a small biscuit tin. Quiet, quick, does the job. USB goes to an Amanero board and from there to <a href="/en/dac/">the DAC NIXIE built for me</a>. Once I've put an album on and sat down, I can skip a track from my phone. The monitor's off.</p>
+<p>Now try “optimising” my Linux by killing everything that runs in the background. Before you send me a report on how much memory you've freed up, come and sit in my chair and put the next track on.</p>
+<h2 id="r54">If you want R5.4 as it was</h2>
+<p>I left <a href="https://github.com/diyaOS/linux.diyaudio.rs">a copy of the website on GitHub</a>, pictures, search and all. The scripts and documentation are in <a href="https://github.com/diyaOS/diyaudio-linux">the other repository</a>. <strong>If you're reading this now, save all three <a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.4">r5.4 release files</a> alongside the clone.</strong> A plain <code>git clone</code> doesn't fetch release attachments.</p>
+<p>The configured system is in <code>diya-root-mx25.tar.zst</code>. The bits that boot it from USB are in <code>diya-boot-template.iso</code>. The third file is <code>r5.4.sha256</code>. There's a copy in the repository under <code>manifests/r5.4.sha256</code>. Keep a working virtual machine with <a href="/en/download/#git">the build tools</a> installed, too. It's easy to say “install this package” while there's still somewhere to get it from. If the system snapshot and all its backups are gone, the scripts alone cannot bring R5.4 back.</p>
+<p>We used Debian 13 or MX 25, a regular account with <code>sudo</code> access and at least 20 GB free on ext4. If you're online, start in an empty directory and get the scripts as they were at the time.</p>
+<pre tabindex="0"><code>git clone --branch r5.4 --depth 1 https://github.com/diyaOS/diyaudio-linux.git r54
+cd r54</code></pre>
+<p><strong>Offline</strong>, start from a clean working copy of the archived R5.4 checkout. Create the directory if needed. Put the two original files, the archive and the boot ISO, in <code>downloads/r5.4/</code> and check them. Stop if either check fails.</p>
+<pre tabindex="0"><code>(cd downloads/r5.4 &amp;&amp; sha256sum -c ../../manifests/r5.4.sha256)</code></pre>
+<p><strong>If GitHub is available</strong> and you don't have the two files, skip the manual copy and the check above. The first script below downloads and checks them for you. Either way, continue here.</p>
+<pre tabindex="0"><code>./setup_root.sh r5.4
+LC_ALL=C ./build.sh
+(cd output &amp;&amp; sha256sum -c diya.iso.sha256)</code></pre>
+<p>Check that each command succeeds before going on. The script asks for <code>sudo</code> itself to restore ownership and permissions. You get <code>output/diya.iso</code>. If you want every byte of the original, <a href="/en/download/">keep the finished ISO too</a>. Our rebuild had a different checksum. The contents of every regular file in SquashFS matched. The modification times of 12 directories differed.</p>
+<p>Boot one live session in QEMU, shut it down, then boot the other.</p>
+<pre tabindex="0"><code>./test_qemu.sh bios --offline
+./test_qemu.sh uefi --offline</code></pre>
+<p>There's no target disk in those tests. <a href="/en/installation/">Test the installer separately</a> on a blank test disk. Pull the stick, boot from disk and repeat what you did in the live session. Once, Midnight Commander passed our test with flying colours. I clicked the icon. Nothing. We'd tested it on disk. I'd clicked it in the live session. Turned out one empty directory belonged to the wrong user.</p>
+<h2 id="novi">If none of this boots any more</h2>
+<p>Build me a new one, then. Here's how I'll try it out.</p>
+<p>I used Debian, MX, antiX Live and Xfce. I wanted to work and listen to music on the same computer. Desktop audio went through PipeWire. In APlayer I could pick a direct ALSA output for the DAC. If you've found a better way, let me see where the signal goes and what happens to it along the way.</p>
+<p>I choose Serbian in Latin script or English when I boot from USB. If I've already told you which language I speak, why ask me again after installation? I need a browser right away. I'll <a href="/en/installation/#dodatni-programi">pick any other browser and decide about Office</a> myself.</p>
+<p>In <strong>AP Web GUI</strong> I pick the DAC and click <strong>Apply</strong>. Under <strong>General → Root folder</strong> I point it at my albums and click <strong>Apply</strong> again. I close it, open it and see what it remembered. I put some music on, read the local address off Conky, open the player on my phone and turn off the monitor. Now give the CPU, disk, graphics and network some work to do. Let's see if the music cuts out.</p>
+<p>Try another recording at a different sample rate. Check the actual output format and log any buffer underruns. If you claim bit-perfect playback, compare the input and output samples. I can turn the volume down in the player and the display will still say 44.1 kHz.</p>
+<p>On R5.4 I listened at full load without a single interruption. That's what I can tell you from my armchair.</p>
+<p>So where did those <a href="/en/bit-perfect/#pet-mikrosekundi">five microseconds</a> come from? We measured that on the Dell running R5.1 with local changes. Under load the USB controller thread got CPU time within 5 µs on 6,234 of its 6,286 wakeups. Its longest wait was 23 µs. If that tells you my bass sounded softer, go back and read what we measured.</p>
+<p>We couldn't reproduce a fault that warranted building a special kernel. That's why I <a href="/en/development/#plan">left Liquorix alone</a>. If yours skips, write down the hardware, output, format, buffer size and what else was running. Make it happen again. Change one thing, play the same recording under the same load, then put the old setting back and see if the fault comes back with it.</p>
+<h2 id="ploca">One more thing</h2>
+<p>As I write this I'm wondering who on earth I'm writing it for. Audiophiles are dying out. Everybody's got a phone and headphones. How many of us still have all this gear at home? Maybe 0.2 percent, if that. I made that up. I haven't counted.</p>
+<p>Then I remembered I'd spent the last five minutes explaining how I'd turned off the monitor and picked up my phone.</p>
+<p>If there's one person left in 2076 who wants to sit down and listen to a record in peace, build it for that person. Come to think of it, I started out building this for one person too.</p>
+<p>Me.</p>
+<p>I have no idea whether you still have ChatGPT. For that matter, do you still have chat? Here I am in Zemun, typing into a little box. Your colleague at the other end is trawling the forums for pictures of the inside of my own DAC. I know whose DAC it is. I know who built it. I even remember what I asked him to measure. Where did we post the pictures? Haven't the foggiest.</p>
+<p>At one point I notice we've got 15 percent of the conversation left. I type, “Step on it, mate, before they cut you off.”</p>
+<p>So here we are, two of us about to run out of conversation, sitting down to write you instructions for the next fifty years.</p>
+<p>That's why I put the whole lot in one place for you.</p>
+<p>If you get it working, open an issue on GitHub. Tell me what you ran it on, what you changed and which record you put on.</p>
+<p>If I don't get back to you straight away, leave the thread open.</p>
+<p><strong>Mikorist</strong> · Zemun, 24 December 2026</p>
+<blockquote><p>P.S. If it still says “Waiting for the author to respond”, put side two on.</p></blockquote>
+<div class="actions"><a class="button" href="https://github.com/diyaOS/diyaudio-linux/blob/main/docs/2076.en.md">Letter on GitHub ↗</a><a class="button secondary" href="/en/download/#git">ISO build tools →</a></div></article></main><footer><div class="wrap">
+<div class="footer-grid"><div><a class="brand" href="/en/"><img alt="" height="44" src="/media/znak.webp" width="44"/><span>diyaudio.rs Linux <small>x86_64</small></span></a><p>Linux for music and movies.<br/>Created by Mikorist.</p></div>
+<div><h3>Distribution</h3><a href="/en/history/">History</a><a href="/en/system/">System</a><a href="/en/audio/">Audio &amp; video</a><a href="/en/bit-perfect/">Bit-perfect playback &amp; measurements</a><a href="/en/dac/">DAC and research</a><a href="/en/hardware/">Hardware</a></div>
+<div><h3>Getting started</h3><a href="/en/gallery/">Gallery</a><a href="/en/installation/">Installation</a><a href="/en/download/">Download</a></div>
+<div><h3>Community</h3><a href="/en/2076/">Letter to 2076</a><a href="/en/development/">Development &amp; AI</a><a href="/en/support/">Support</a><a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum <span aria-hidden="true">↗</span></a><a href="https://github.com/diyaOS/diyaudio-linux">GitHub <span aria-hidden="true">↗</span></a><a href="https://mikorist.com/zasto-sam-napravio-svoj-linux-za-audio/">Mikorist's blog <span aria-hidden="true">↗</span></a></div>
+</div>
+<div class="footer-bottom"><span>linux.diyaudio.rs · Mikorist</span><span>R5.4 · <a href="/en/download/">Release status</a></span></div>
+</div></footer>
+<button class="back-to-top" type="button" aria-label="Back to top" title="Back to top" hidden>
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11l7-7 7 7M12 4v16"/></svg>
+</button>
+<dialog aria-labelledby="vista-title" id="vista">
+<div class="bar"><strong id="vista-title">Screenshot</strong><div class="tools">
+<button aria-label="Previous screenshot" id="prev" type="button">←</button><button aria-label="Next screenshot" id="next" type="button">→</button>
+<button autofocus="" id="close" type="button">Close</button></div></div><img alt="" id="vista-img"/></dialog></body></html>

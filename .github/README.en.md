@@ -4,7 +4,9 @@
 
 [Website](https://linux.diyaudio.rs/en/) · [Download the ISO](https://linux.diyaudio.rs/en/download/) · [Build the system](https://github.com/diyaOS/diyaudio-linux) · [R5.4 release](https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.4)
 
-This is a public copy of [linux.diyaudio.rs](https://linux.diyaudio.rs/en/). All 12 sections are available in Serbian and English. Switch languages to read the same section in the other language.
+This is a public copy of [linux.diyaudio.rs](https://linux.diyaudio.rs/en/). All 13 sections are available in Serbian and English. Switch languages to read the same section in the other language.
+
+[**A letter to the AI of 2076**](https://linux.diyaudio.rs/en/2076/) · [Read on GitHub](https://github.com/diyaOS/diyaudio-linux/blob/main/docs/2076.en.md)
 
 ## From a USB stick to your first album
 
@@ -29,4 +31,4 @@ The checksum check is silent on success. Open the [English](http://127.0.0.1:800
 
 Pages, search, screenshots and video work from the local copy. You need internet access to follow external references or download the system. The articles credit contributors and link to the original discussions and sources.
 
-The repository root contains the same files as the public website. The `.github/` directory adds these two guides and checksums for all 148 public files. The ISO build scripts and distribution documentation live in [diyaOS/diyaudio-linux](https://github.com/diyaOS/diyaudio-linux).
+The repository root contains the same files as the public website. The `.github/` directory adds these two guides and checksums for all 150 public files. The ISO build scripts and distribution documentation live in [diyaOS/diyaudio-linux](https://github.com/diyaOS/diyaudio-linux).
