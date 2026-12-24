@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html data-theme="dark" lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#0a1118" name="theme-color"/>
+<meta content="no-referrer" name="referrer"/>
+<title>Download | diyaudio.rs Linux</title>
+<meta content="Download diya.iso R5.4, verify MD5 and SHA256 or build an ISO from the public clone and test it in QEMU." name="description"/>
+<meta content="Mikorist" name="author"/>
+<link href="https://linux.diyaudio.rs/en/download/" rel="canonical"/>
+<link href="/ikona.png" rel="icon" type="image/png"/>
+<script>try{if(localStorage.getItem("diyaudio-linux-tema")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
+<noscript><style>.theme-toggle,.search{display:none}</style></noscript>
+<link href="/style.css?v=r54ap1" rel="stylesheet"/>
+<script defer="" src="/en/pretraga.js?v=r54ap1"></script>
+<script defer="" src="/en/site.js?v=r54top1"></script><link href="https://linux.diyaudio.rs/preuzimanje/" hreflang="sr-Latn" rel="alternate"/><link href="https://linux.diyaudio.rs/en/download/" hreflang="en" rel="alternate"/><link href="https://linux.diyaudio.rs/preuzimanje/" hreflang="x-default" rel="alternate"/><link href="/jezik.css?v=1" rel="stylesheet"/><script defer="" src="/jezik.js?v=1"></script><style>.doc-body p.izvor,.gallery p.izvor{font-size:.875rem;line-height:1.8;margin:.55rem 0 1.35rem;color:var(--muted)}.izvor a{display:inline-block;white-space:nowrap}.gallery>p{max-width:78ch}.doc-body blockquote{max-width:72ch}</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<div class="headerline"><a class="brand" href="/en/"><img alt="" height="44" src="/media/znak.webp" width="44"/><span>diyaudio.rs Linux <small>x86_64</small></span></a><div aria-label="Language" class="lang" role="group"><a aria-label="Srpski" href="/preuzimanje/" hreflang="sr-Latn" lang="sr-Latn" title="Srpski">SRP</a><a aria-current="page" aria-label="English" href="/en/download/" hreflang="en" lang="en" title="English">ENG</a></div>
+<div class="header-actions">
+<div class="search" role="search"><input aria-controls="results" aria-label="Search the site" autocomplete="off" id="q" placeholder="Search" type="search"/><div aria-live="polite" hidden="" id="results"></div></div>
+<button aria-label="Change theme" class="theme-toggle" id="theme" title="Change theme" type="button">◐</button>
+<a class="forum-link" href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum <span aria-hidden="true">↗</span></a>
+<a class="forum-link github-link" href="https://github.com/diyaOS/diyaudio-linux">GitHub <span aria-hidden="true">↗</span></a>
+</div></div>
+<button aria-controls="site-nav" aria-expanded="false" class="nav-toggle" hidden="" id="nav-toggle" type="button"><span aria-hidden="true">☰</span> Menu</button>
+<nav aria-label="Main menu" id="site-nav"><a href="/en/">Home</a><a href="/en/history/">History</a><a href="/en/system/">System</a><a href="/en/audio/">Audio &amp; video</a><a href="/en/hardware/">Hardware</a><a href="/en/gallery/">Gallery</a><a href="/en/installation/">Installation</a><a aria-current="page" href="/en/download/">Download</a><a href="/en/development/">Development &amp; AI</a><a href="/en/support/">Support</a></nav></div></header><main class="wrap" id="main" tabindex="-1"><header class="page-intro"><p class="kicker">ISO / x86_64</p><h1>Download</h1><p class="lead">The filename and Google Drive address stay the same. Every new diya.iso has its own MD5 and SHA256 checksums.</p></header><div class="doc-body">
+<div id="izdanje">
+<p class="kicker">R5.4 · ISO built 23 December 2026 · GitHub release 24 December 2026</p>
+<div class="actions"><a class="button" href="https://drive.google.com/file/d/14fCpKDDwaYW9FMTdBL4Veb6XSttrpHS-/view?usp=share_link">diya.iso · Google Drive <span aria-hidden="true">↗</span></a><a class="button secondary" href="#git">Build your own ISO</a><a class="button secondary" href="#usb">How do I put it on USB? <span aria-hidden="true">↓</span></a></div>
+<p><strong>diya.iso</strong> · 1.51 GiB (1,625,030,656 bytes) · <a href="#provera">How do I verify the file?</a></p>
+<p><strong>Drive ISO MD5</strong></p>
+<pre><code id="md5">27e64130392b17b77d6a521f8a08e3b2</code></pre>
+<p><strong>Drive ISO SHA256</strong></p>
+<pre><code id="sha256">1bb18ad48a21bd7288b69dabe5d0e185946fe1b70bfe4bd3da28364a564a5d4c</code></pre>
+</div>
+<h3 id="prvi-usb">Can I keep Windows?</h3>
+<p>In October 2010 someone sent me that question about Ubuntu. I started a thread so others could read the answer. I was going through the different ways of installing it when Zen Mod asked why the fellow needed to install it at all. The next day I added how I used GRUB4DOS to try several systems from one stick.</p>
+<p>You can still leave Windows on the drive while you try R5.4. If you already use <a href="/en/installation/#usb">Ventoy</a>, put the ISO alongside your other images and start the live system. If you later run the installer, using the entire drive erases Windows and everything else on the selected drive.</p>
+<p class="source-note izvor">diyAudio.rs · <a href="https://www.diyaudio.rs/topic/2681-kako-instalirati-ubuntu-i-windows-zajedno/?comment=52814&amp;do=findComment" hreflang="sr" title="Mikorist · 2010-10-15">Mikorist&nbsp;#1</a> · <a href="https://www.diyaudio.rs/topic/2681-kako-instalirati-ubuntu-i-windows-zajedno/?comment=52968&amp;do=findComment" hreflang="sr" title="Zen Mod · 2010-10-16">Zen Mod&nbsp;#5</a> · <a href="https://www.diyaudio.rs/topic/2681-kako-instalirati-ubuntu-i-windows-zajedno/?comment=52993&amp;do=findComment" hreflang="sr" title="Mikorist · 2010-10-16">Mikorist&nbsp;#11</a></p>
+<h2 id="git">Build an ISO without a GitHub account</h2>
+<p><a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.4">GitHub Release r5.4</a> · <a href="https://github.com/diyaOS/diyaudio-linux/blob/main/docs/BUILD.en.md">Detailed guide and troubleshooting</a></p>
+<h3 id="alati">Build tools</h3><p>The download uses public HTTPS. No GitHub account, token, SSH key or <code>gh</code> client is needed. On Debian 13 or MX 25, use a regular account with local <code>sudo</code> privileges. Allow at least 20 GB of free space on a Linux filesystem such as ext4.</p><pre><code>sudo apt update
+sudo apt install bash ca-certificates coreutils curl diffutils gawk git python3 sed squashfs-tools tar xorriso zstd</code></pre>
+<h3 id="klon">Clone and build</h3><p>Start in a directory that does not already contain a <code>diyaudio-linux</code> folder. Run each line in order and stop if a command fails. Run both scripts as your regular user, without a <code>sudo</code> prefix.</p><pre><code>git clone https://github.com/diyaOS/diyaudio-linux.git
+cd diyaudio-linux
+./setup_root.sh r5.4
+./build.sh</code></pre>
+<p>The clone includes <code>manifests/r5.4.sha256</code>. Setup downloads the root filesystem and boot template, totalling 1,722,611,472 bytes, and verifies both SHA256 checksums. If <code>sudo</code> asks for your password, enter it locally in the terminal. Setup uses <code>sudo</code> to restore the original owners and permissions.</p><h3 id="lokalni-iso">Verify the local image</h3><p>The result is <code>output/diya.iso</code>. Stay in the <code>diyaudio-linux</code> directory and check both local checksums. Both checks should report success, for example “diya.iso: OK” in English. The SHA256 and MD5 on the download page apply only to the ready-made Drive ISO. A local build can have a different size and different checksums.</p><pre><code>(cd output &amp;&amp; sha256sum -c diya.iso.sha256 &amp;&amp; md5sum -c diya.iso.md5)</code></pre>
+<h3 id="qemu">Graphical test in QEMU</h3><p>For a graphical test, install all three packages. <code>qemu-system-x86</code> runs the virtual machine, <code>qemu-system-gui</code> provides the window and <code>ovmf</code> supplies UEFI firmware. Skip this step if you only want to build the ISO.</p><pre><code>sudo apt install qemu-system-x86 qemu-system-gui ovmf</code></pre>
+<p>Start the BIOS test first. Once Xfce appears, shut down the guest from its menu before starting UEFI. Each test uses 4 GiB of RAM and four virtual CPUs. The <code>--offline</code> option disables networking. The script boots a live session without an installation disk.</p><pre><code>./test_qemu.sh bios --offline
+./test_qemu.sh uefi --offline</code></pre>
+<p><a href="/en/development/#git">How we tested the public build</a></p>
+<h2 id="usb">I've downloaded diya.iso. What now?</h2>
+<p>Leave it intact, even if Windows gave it a WinRAR icon. Copy it to an ordinary USB stick and you'll have a stick containing one file called <code>diya.iso</code>. The computer won't boot from it.</p>
+<p><strong>Already have <a href="/en/installation/#ventoy">Ventoy</a> on your USB stick?</strong> In that case, go ahead and copy it alongside your other ISO files. When booting from the stick, select <strong>diya.iso</strong> from the menu.</p>
+<aside class="notice"><p><strong>Use an ordinary USB stick of at least 4 GB.</strong> Back up anything you need. Writing the image erases the entire stick. You only need one of these tools.</p></aside>
+<ul>
+<li><strong>Windows</strong> · In <a href="/en/installation/#rufus">Rufus</a> select your USB stick and <code>diya.iso</code>, check the stick's capacity and click <strong>START</strong>. If prompted, choose <strong>DD</strong>.</li>
+<li><strong>Windows, Linux and macOS</strong> · In <a href="/en/installation/#etcher">balenaEtcher</a> select <strong>Flash from file</strong>, choose <code>diya.iso</code>, then use <strong>Select target</strong> to choose your USB stick. Check that it's the right one and click <strong>Flash!</strong></li>
+<li><strong>MX Linux</strong> · You already have <a href="/en/installation/#mx-usb">MX Live USB Maker</a>. Select the USB stick, ISO and <strong>Image mode</strong>.</li>
+</ul>
+<p>If you're following the older forum guide, there's also <a href="/en/installation/#unetbootin">UNetbootin</a>.</p>
+<p>Wait for writing to finish. Decline any Windows prompt to format the drive. Restart and <a href="/en/installation/#live">select the USB stick in the boot menu</a>. Leave <strong>English (USA)</strong> selected on the first screen. Choose <strong>Check Live media</strong> on the second. If the check passes, choose <strong>Start diyaudio.rs Linux</strong>. Once the desktop appears you can play music straight away. No installation is required.</p>
+<h2 id="provera">Verify the prebuilt Drive ISO</h2>
+<p>If your Downloads folder contains <code>diya.iso</code> and <code>diya (1).iso</code>, the number in brackets just means your browser found a file with the same name. You may have downloaded the same release twice.</p>
+<p>Open a terminal in the directory containing the file. If your browser added a number, use the full filename in the commands.</p>
+<p><strong>Linux</strong></p><pre><code>md5sum "diya.iso"
+sha256sum "diya.iso"</code></pre>
+<p><strong>Windows PowerShell</strong></p><pre><code>Get-FileHash -Algorithm MD5 ".\diya.iso"
+Get-FileHash -Algorithm SHA256 ".\diya.iso"</code></pre>
+<p>MD5 has 32 characters and SHA256 has 64. Compare each checksum with the corresponding value for the same release. Uppercase and lowercase letters are equivalent. If even one character differs, stop before writing to USB and check the file and release you selected.</p>
+<h3 id="tri-slike">Same link as yesterday. Which image?</h3>
+<p>On 5 September 2024 mutayu reported that his PC kept cycling back to the login prompt. I asked which image he’d downloaded. He could quite reasonably have said, “The one you gave me.”</p>
+<p>I’d gone through three versions since the day before.</p>
+<p class="source-note izvor">diyAudio.rs · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=461107&amp;do=findComment" hreflang="sr" title="mutayu · 2024-09-05">mutayu&nbsp;#652</a> · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=461108&amp;do=findComment" hreflang="sr" title="Mikorist · 2024-09-05">Mikorist&nbsp;#653</a></p>
+<p>That’s why I ask for the checksum as well as the date. For a Drive download, compare yours with <a href="/en/download/#provera">the published ISO checksum</a>. If you built the image yourself, tell us which release you used. Your build has <a href="/en/download/#lokalni-iso">its own checksum</a>.</p>
+<h2 id="r5">Which version is on Drive?</h2>
+<p id="probe">The final R5.4 passed integrity checks, English and Serbian Live tests and the author’s installation on the reference Dell. The checksums above identify that exact ISO. The earlier R5.1 audio measurements remain measurements of that system.</p>
+<div class="actions"><a class="button" href="/en/installation/">From USB stick to disk <span aria-hidden="true">→</span></a><a class="button secondary" href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum thread <span aria-hidden="true">↗</span></a></div>
+</div></main><footer><div class="wrap">
+<div class="footer-grid"><div><a class="brand" href="/en/"><img alt="" height="44" src="/media/znak.webp" width="44"/><span>diyaudio.rs Linux <small>x86_64</small></span></a><p>Linux for music and movies.<br/>Created by Mikorist.</p></div>
+<div><h3>Distribution</h3><a href="/en/history/">History</a><a href="/en/system/">System</a><a href="/en/audio/">Audio &amp; video</a><a href="/en/bit-perfect/">Bit-perfect playback &amp; measurements</a><a href="/en/dac/">DAC and research</a><a href="/en/hardware/">Hardware</a></div>
+<div><h3>Getting started</h3><a href="/en/gallery/">Gallery</a><a href="/en/installation/">Installation</a><a href="/en/download/">Download</a></div>
+<div><h3>Community</h3><a href="/en/development/">Development &amp; AI</a><a href="/en/support/">Support</a><a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum <span aria-hidden="true">↗</span></a><a href="https://github.com/diyaOS/diyaudio-linux">GitHub <span aria-hidden="true">↗</span></a><a href="https://mikorist.com/zasto-sam-napravio-svoj-linux-za-audio/">Mikorist's blog <span aria-hidden="true">↗</span></a></div>
+</div>
+<div class="footer-bottom"><span>linux.diyaudio.rs · Mikorist</span><span>R5.4 · <a href="/en/download/">Release status</a></span></div>
+</div></footer>
+<button class="back-to-top" type="button" aria-label="Back to top" title="Back to top" hidden>
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11l7-7 7 7M12 4v16"/></svg>
+</button>
+<dialog aria-labelledby="vista-title" id="vista">
+<div class="bar"><strong id="vista-title">Screenshot</strong><div class="tools">
+<button aria-label="Previous screenshot" id="prev" type="button">←</button><button aria-label="Next screenshot" id="next" type="button">→</button>
+<button autofocus="" id="close" type="button">Close</button></div></div><img alt="" id="vista-img"/></dialog></body></html>

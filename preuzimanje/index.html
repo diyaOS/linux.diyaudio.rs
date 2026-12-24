@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html data-theme="dark" lang="sr-Latn"><head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#0a1118" name="theme-color"/>
+<meta content="no-referrer" name="referrer"/>
+<title>Preuzimanje | diyaudio.rs Linux</title>
+<meta content="Preuzmi diya.iso R5.4, proveri MD5 i SHA256 ili napravi ISO iz javnog klona i probaj ga u QEMU-u." name="description"/>
+<meta content="Mikorist" name="author"/>
+<link href="https://linux.diyaudio.rs/preuzimanje/" rel="canonical"/>
+<link href="/ikona.png" rel="icon" type="image/png"/>
+<script>try{if(localStorage.getItem("diyaudio-linux-tema")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
+<noscript><style>.theme-toggle,.search{display:none}</style></noscript>
+<link href="/style.css?v=r54ap1" rel="stylesheet"/>
+<script defer="" src="/pretraga.js?v=r54ap1"></script>
+<script defer="" src="/site.js?v=r54top1"></script><link href="https://linux.diyaudio.rs/preuzimanje/" hreflang="sr-Latn" rel="alternate"/><link href="https://linux.diyaudio.rs/en/download/" hreflang="en" rel="alternate"/><link href="https://linux.diyaudio.rs/preuzimanje/" hreflang="x-default" rel="alternate"/><link href="/jezik.css?v=1" rel="stylesheet"/><script defer="" src="/jezik.js?v=1"></script><style>.doc-body p.izvor,.gallery p.izvor{font-size:.875rem;line-height:1.8;margin:.55rem 0 1.35rem;color:var(--muted)}.izvor a{display:inline-block;white-space:nowrap}.gallery>p{max-width:78ch}.doc-body blockquote{max-width:72ch}</style></head>
+<body><a class="skip" href="#main">Pređi na sadržaj</a>
+<header class="site-header"><div class="wrap">
+<div class="headerline"><a class="brand" href="/"><img alt="" height="44" src="/media/znak.webp" width="44"/><span>diyaudio.rs Linux <small>x86_64</small></span></a><div aria-label="Jezik" class="lang" role="group"><a aria-current="page" aria-label="Srpski" href="/preuzimanje/" hreflang="sr-Latn" lang="sr-Latn" title="Srpski">SRP</a><a aria-label="English" href="/en/download/" hreflang="en" lang="en" title="English">ENG</a></div>
+<div class="header-actions">
+<div class="search" role="search"><input aria-controls="results" aria-label="Pretraži sajt" autocomplete="off" id="q" placeholder="Pretraga" type="search"/><div aria-live="polite" hidden="" id="results"></div></div>
+<button aria-label="Promeni temu" class="theme-toggle" id="theme" title="Promeni temu" type="button">◐</button>
+<a class="forum-link" href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum <span aria-hidden="true">↗</span></a>
+<a class="forum-link github-link" href="https://github.com/diyaOS/diyaudio-linux">GitHub <span aria-hidden="true">↗</span></a>
+</div></div>
+<button aria-controls="site-nav" aria-expanded="false" class="nav-toggle" hidden="" id="nav-toggle" type="button"><span aria-hidden="true">☰</span> Meni</button>
+<nav aria-label="Glavni meni" id="site-nav"><a href="/">Početna</a><a href="/istorijat/">Istorijat</a><a href="/sistem/">Arhitektura</a><a href="/zvuk/">Zvuk i slika</a><a href="/hardver/">Hardver</a><a href="/galerija/">Galerija</a><a href="/instalacija/">Instalacija</a><a aria-current="page" href="/preuzimanje/">Preuzimanje</a><a href="/razvoj/">Razvoj i AI</a><a href="/podrska/">Podrška</a></nav></div></header><main class="wrap" id="main" tabindex="-1"><header class="page-intro"><p class="kicker">ISO / x86_64</p><h1>Preuzimanje</h1><p class="lead">Ime fajla i adresa na Google Drive-u ostaju isti. Svaki novi diya.iso ima svoj MD5 i SHA256.</p></header><div class="doc-body">
+<div id="izdanje">
+<p class="kicker">R5.4 · ISO od 23. decembra 2026. · GitHub izdanje od 24. decembra 2026.</p>
+<div class="actions"><a class="button" href="https://drive.google.com/file/d/14fCpKDDwaYW9FMTdBL4Veb6XSttrpHS-/view?usp=share_link">diya.iso · Google Drive <span aria-hidden="true">↗</span></a><a class="button secondary" href="#git">Samostalna izrada</a><a class="button secondary" href="#usb">Kako na fleš? <span aria-hidden="true">↓</span></a></div>
+<p><strong>diya.iso</strong> · 1,51 GiB (1.625.030.656 bajtova) · <a href="#provera">Kako da proverim fajl?</a></p>
+<p><strong>MD5 za ISO sa Drive-a</strong></p>
+<pre><code id="md5">27e64130392b17b77d6a521f8a08e3b2</code></pre>
+<p><strong>SHA256 za ISO sa Drive-a</strong></p>
+<pre><code id="sha256">1bb18ad48a21bd7288b69dabe5d0e185946fe1b70bfe4bd3da28364a564a5d4c</code></pre>
+</div>
+<h3 id="prvi-usb">Mogu li da zadržim Windows?</h3>
+<p>U oktobru 2010. čovek mi privatno postavi to pitanje za Ubuntu. Otvorim temu da i drugi vide odgovor. Krenem od nekoliko načina instalacije, a Zen Mod lepo pita što ga čovek uopšte instalira. Sutradan dopišem i kako sam ja sa jednog fleša isprobavao više sistema pomoću GRUB4DOS-a.</p>
+<p>Za probu R5.4 možete i danas da ostavite Windows na disku. Ako već imate <a href="/instalacija/#usb">Ventoy na flešu</a>, dodajte ISO uz ostale. Izaberite Live. Ako kasnije pokrenete instalater, izbor celog diska briše i Windows i sve ostalo na izabranom disku.</p>
+<p class="source-note izvor">diyAudio.rs · <a href="https://www.diyaudio.rs/topic/2681-kako-instalirati-ubuntu-i-windows-zajedno/?comment=52814&amp;do=findComment" hreflang="sr" title="Mikorist · 2010-10-15">Mikorist&nbsp;#1</a> · <a href="https://www.diyaudio.rs/topic/2681-kako-instalirati-ubuntu-i-windows-zajedno/?comment=52968&amp;do=findComment" hreflang="sr" title="Zen Mod · 2010-10-16">Zen Mod&nbsp;#5</a> · <a href="https://www.diyaudio.rs/topic/2681-kako-instalirati-ubuntu-i-windows-zajedno/?comment=52993&amp;do=findComment" hreflang="sr" title="Mikorist · 2010-10-16">Mikorist&nbsp;#11</a></p>
+<h2 id="git">Napravi ISO bez GitHub naloga</h2>
+<p><a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.4">GitHub Release r5.4</a> · <a href="https://github.com/diyaOS/diyaudio-linux/blob/main/docs/BUILD.md">Detaljno uputstvo i rešavanje problema</a></p>
+<h3 id="alati">Alati za izradu ISO-a</h3><p>Za preuzimanje je dovoljan HTTPS. Ne treba ti GitHub nalog, token, SSH ključ ni <code>gh</code>. Na Debianu 13 ili MX 25 koristi običan korisnički nalog sa pravom na <code>sudo</code>. Planiraj bar 20 GB slobodnog prostora na Linux particiji, recimo ext4.</p><pre><code>sudo apt update
+sudo apt install bash ca-certificates coreutils curl diffutils gawk git python3 sed squashfs-tools tar xorriso zstd</code></pre>
+<h3 id="klon">Kloniranje i izrada</h3><p>Počni u direktorijumu u kome nema fascikle <code>diyaudio-linux</code>. Pokreći komande redom, jednu po jednu. Ako neka prijavi grešku, tu stani. Obe skripte pokreni bez <code>sudo</code> ispred imena.</p><pre><code>git clone https://github.com/diyaOS/diyaudio-linux.git
+cd diyaudio-linux
+./setup_root.sh r5.4
+./build.sh</code></pre>
+<p>Klon već sadrži manifest <code>manifests/r5.4.sha256</code>. Skripta preuzima rootfs i boot predložak, ukupno 1.722.611.472 bajta, i proverava obe SHA256 sume. Ako <code>sudo</code> zatraži lozinku, unesi je lokalno u terminalu. Skripta tako vraća originalne vlasnike i dozvole.</p><h3 id="lokalni-iso">Provera lokalne slike</h3><p>Rezultat je <code>output/diya.iso</code>. Ostani u direktorijumu <code>diyaudio-linux</code> i proveri obe sume. Za obe provere očekuj „diya.iso: U redu“ ili „diya.iso: OK“, zavisno od jezika terminala. SHA256 i MD5 na stranici za preuzimanje važe samo za gotov ISO sa Drive-a. Lokalno napravljena slika može imati drugu veličinu i druge sume.</p><pre><code>(cd output &amp;&amp; sha256sum -c diya.iso.sha256 &amp;&amp; md5sum -c diya.iso.md5)</code></pre>
+<h3 id="qemu">Grafička proba u QEMU-u</h3><p>Za probu u grafičkoj sesiji instaliraj sva tri paketa. <code>qemu-system-x86</code> pokreće mašinu, <code>qemu-system-gui</code> daje prozor, a <code>ovmf</code> omogućava UEFI. Za samu izradu ISO-a možeš preskočiti ovaj korak.</p><pre><code>sudo apt install qemu-system-x86 qemu-system-gui ovmf</code></pre>
+<p>Pokreni prvo BIOS. Kad vidiš Xfce, ugasi virtuelnu mašinu iz njenog menija. Tek tada pokreni UEFI. Svaka proba koristi 4 GiB RAM-a i četiri virtuelna procesora. Opcija <code>--offline</code> isključuje mrežu. Skripta pokreće Live sistem bez diska za instalaciju.</p><pre><code>./test_qemu.sh bios --offline
+./test_qemu.sh uefi --offline</code></pre>
+<p><a href="/razvoj/#git">Kako smo proverili javni build</a></p>
+<h2 id="usb">Skinuo sam diya.iso. Šta sad?</h2>
+<p>Nemojte da ga raspakujete, čak ni ako mu je Windows nacrtao ikonicu WinRAR-a. Ako ga samo iskopirate na običan fleš, na njemu ćete imati jedan fajl koji se zove <code>diya.iso</code>. Računar se sa njega neće podići.</p>
+<p><strong>Već imate <a href="/instalacija/#ventoy">Ventoy</a> na flešu?</strong> Onda ga baš tako iskopirajte, pored ostalih ISO fajlova. Kad pokrenete računar sa fleša, izaberite <strong>diya.iso</strong> iz menija.</p>
+<aside class="notice"><p><strong>Uzmite običan fleš od 4 GB ili veći.</strong> Sačuvajte sve što vam treba sa njega. Upis slike briše sadržaj celog fleša. Dovoljan je jedan od ovih programa.</p></aside>
+<ul>
+<li><strong>Windows</strong> · U <a href="/instalacija/#rufus">Rufusu</a> izaberite fleš i <code>diya.iso</code>, proverite kapacitet fleša i kliknite na <strong>START</strong>. Ako ponudi izbor, izaberite <strong>DD</strong>.</li>
+<li><strong>Windows, Linux i macOS</strong> · U programu <a href="/instalacija/#etcher">balenaEtcher</a> idite na <strong>Flash from file</strong>, izaberite <code>diya.iso</code>, pa preko <strong>Select target</strong> izaberite fleš. Proverite da li je pravi i kliknite na <strong>Flash!</strong></li>
+<li><strong>MX Linux</strong> · Već imate <a href="/instalacija/#mx-usb">MX Live USB Maker</a>. Izaberite fleš, ISO i <strong>Image mode</strong>.</li>
+</ul>
+<p>Ako ste krenuli po starom uputstvu sa foruma, tu je i <a href="/instalacija/#unetbootin">UNetbootin</a>.</p>
+<p>Sačekajte da se upis završi. Ako Windows predloži formatiranje, odbijte. Restartujte računar, u <a href="/instalacija/#live">Boot meniju izaberite fleš</a>. Na prvom ekranu izaberite <strong>Srpski (latinica)</strong>. Na drugom izaberite <strong>Proveri ispravnost Live medija</strong>. Ako je provera prošla, izaberite <strong>Pokreni diyaudio.rs Linux</strong>. Kad se pojavi desktop, možete da pustite muziku. Instalacija na disk vam za to ne treba.</p>
+<h2 id="provera">Provera gotovog ISO-a sa Drive-a</h2>
+<p>Ako u Downloads imate <code>diya.iso</code> i <code>diya (1).iso</code>, ono u zagradi vam samo kaže da je pregledač već zatekao fajl sa istim imenom. Moguće je da ste dva puta skinuli isti Linux.</p>
+<p>Otvorite terminal u direktorijumu u kome je fajl. Ako je pregledač dodao broj, u komandama upišite puno ime tog fajla.</p>
+<p><strong>Linux</strong></p><pre><code>md5sum "diya.iso"
+sha256sum "diya.iso"</code></pre>
+<p><strong>Windows PowerShell</strong></p><pre><code>Get-FileHash -Algorithm MD5 ".\diya.iso"
+Get-FileHash -Algorithm SHA256 ".\diya.iso"</code></pre>
+<p>MD5 ima 32 znaka, SHA256 ima 64. Uporedite svaku sumu sa odgovarajućom vrednošću za isto izdanje. Velika i mala slova ovde znače isto. Ako se makar jedan znak razlikuje, nemojte još upisivati sliku na fleš. Proverite da li ste izabrali pravi fajl i izdanje.</p>
+<h3 id="tri-slike">Isti link od juče. A koja slika?</h3>
+<p>Petog septembra 2024. mutayu javlja da ga računar vrati na prijavu pa opet ukrug. Pitam ga koju je sliku skinuo. Mogao je komotno da mi odgovori da je skinuo onu koju sam mu dao.</p>
+<p>Samo što sam ja od prethodnog dana promenio tri verzije.</p>
+<p class="source-note izvor">diyAudio.rs · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=461107&amp;do=findComment" hreflang="sr" title="mutayu · 2024-09-05">mutayu&nbsp;#652</a> · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=461108&amp;do=findComment" hreflang="sr" title="Mikorist · 2024-09-05">Mikorist&nbsp;#653</a></p>
+<p>Zato uz datum napišite i kontrolnu sumu svoje slike. Ako je fajl sa Drive-a, uporedite je sa <a href="/preuzimanje/#provera">sumom za objavljeni ISO</a>. Ako ste ga sami napravili, napišite i iz kog izdanja. Vaša slika ima <a href="/preuzimanje/#lokalni-iso">sopstvenu kontrolnu sumu</a>.</p>
+<h2 id="r5">Koja verzija je na Drive-u?</h2>
+<p id="probe">Konačni R5.4 je prošao proveru integriteta, Live na oba jezika i autorovu instalaciju na referentnom Dellu. Gornje sume identifikuju upravo taj ISO. Ranija audio merenja R5.1 ostaju merenja tog sistema.</p>
+<div class="actions"><a class="button" href="/instalacija/">Od fleša do diska <span aria-hidden="true">→</span></a><a class="button secondary" href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Tema na forumu <span aria-hidden="true">↗</span></a></div>
+</div></main><footer><div class="wrap">
+<div class="footer-grid"><div><a class="brand" href="/"><img alt="" height="44" src="/media/znak.webp" width="44"/><span>diyaudio.rs Linux <small>x86_64</small></span></a><p>Linux za muziku i filmove.<br/>Autor distribucije je Mikorist.</p></div>
+<div><h3>Distribucija</h3><a href="/istorijat/">Istorijat</a><a href="/sistem/">Arhitektura</a><a href="/zvuk/">Zvuk i slika</a><a href="/bit-perfect/">Bit-perfect i merenja</a><a href="/dac/">DAC i literatura</a><a href="/hardver/">Hardver</a></div>
+<div><h3>Pokretanje</h3><a href="/galerija/">Galerija</a><a href="/instalacija/">Instalacija</a><a href="/preuzimanje/">Preuzimanje</a></div>
+<div><h3>Zajednica</h3><a href="/razvoj/">Razvoj i AI</a><a href="/podrska/">Podrška</a><a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum <span aria-hidden="true">↗</span></a><a href="https://github.com/diyaOS/diyaudio-linux">GitHub <span aria-hidden="true">↗</span></a><a href="https://mikorist.com/zasto-sam-napravio-svoj-linux-za-audio/">Mikoristov blog <span aria-hidden="true">↗</span></a></div>
+</div>
+<div class="footer-bottom"><span>linux.diyaudio.rs · Mikorist</span><span>R5.4 · <a href="/preuzimanje/">Stanje izdanja</a></span></div>
+</div></footer>
+<button class="back-to-top" type="button" aria-label="Nazad na vrh" title="Nazad na vrh" hidden>
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11l7-7 7 7M12 4v16"/></svg>
+</button>
+<dialog aria-labelledby="vista-title" id="vista">
+<div class="bar"><strong id="vista-title">Snimak ekrana</strong><div class="tools">
+<button aria-label="Prethodni snimak" id="prev" type="button">←</button><button aria-label="Sledeći snimak" id="next" type="button">→</button>
+<button autofocus="" id="close" type="button">Zatvori</button></div></div><img alt="" id="vista-img"/></dialog></body></html>

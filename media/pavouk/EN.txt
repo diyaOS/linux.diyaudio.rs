@@ -1,0 +1,99 @@
+Pavouk AD1865N-K | Mikorist and Nixie
+
+Photos 01 to 05 © Nixie. Photo 06 © Mikorist. Scope captures 07 to 12 © NIXIE62. Published with permission. Photos 13 to 20 © Nixie, 21 and 22 © Mikorist. All captures predate this unit. None measures the power supply or output of this particular DAC.
+
+https://linux.diyaudio.rs/en/dac/#moj-pavouk
+
+https://www.hi-files.com/forum/index.php?/topic/40702-ad1865-dac-blast-from-the-past/page/4/#comment-845743
+
+https://www.hi-files.com/forum/index.php?/topic/40702-ad1865-dac-blast-from-the-past/page/6/#comment-846164
+
+https://www.hi-files.com/forum/index.php?/topic/40702-ad1865-dac-blast-from-the-past/page/12/#comment-855006
+
+https://www.diyaudio.com/community/threads/dac-ad1862-almost-tht-i2s-input-nos-r-2r.354078/post-7582964
+
+https://www.hi-files.com/forum/index.php?/topic/40702-ad1865-dac-blast-from-the-past/page/21/#comment-857534
+
+https://www.hi-files.com/forum/index.php?/topic/40702-ad1865-dac-blast-from-the-past/page/22/#comment-858071
+
+https://www.hi-files.com/forum/index.php?/topic/40702-ad1865-dac-blast-from-the-past/page/22/#comment-858168
+
+https://www.hi-files.com/forum/index.php?/topic/40702-ad1865-dac-blast-from-the-past/page/24/#comment-861528
+
+https://www.hi-files.com/forum/index.php?/topic/40702-ad1865-dac-blast-from-the-past/page/22/#comment-858229
+
+https://www.hi-files.com/forum/index.php?/topic/40702-ad1865-dac-blast-from-the-past/page/23/#comment-858581
+
+01-sklapanje.jpg | During assembly, with the transformer and display board at the front.
+https://www.hi-files.com/forum/uploads/monthly_2024_01/IMG_20240128_171114_copy_1664x1248.jpg.709ab991bac9121cc899b9249a10e63c.jpg
+
+02-pavouk.jpg | Top view. Eight yellow capacitors on the right, USB input and RCA pair at the back.
+https://www.hi-files.com/forum/uploads/monthly_2024_01/Pavouk1.jpg.3d9f5412e9e77fad11509da5bf6bc75e.jpg
+
+03-panel.jpg | Rear panel. USB, RCA outputs, power switch and mains inlet.
+https://www.hi-files.com/forum/uploads/monthly_2024_01/IMG_20240128_193734_copy_1664x1248.jpg.207ed56acb04fc2cfc57e322cfdae18e.jpg
+
+04-oled.jpg | On the bench. The OLED reads PCM 384 kHz.
+https://www.hi-files.com/forum/uploads/monthly_2024_01/IMG_20240128_200122_copy_1248x1664.jpg.4fe6994b8edb0b60665a4bc9d80bf279.jpg
+
+05-proba.jpg | The DAC connected and running with the lid off.
+https://www.hi-files.com/forum/uploads/monthly_2024_01/IMG_20240128_204307_copy_1248x1664.jpg.a260d9102752d2d9d3bc6f3b767885cb.jpg
+
+06-whammy.jpg | On my WHAMMY headphone amplifier. The display reads PCM 44.1 kHz.
+https://www.hi-files.com/forum/uploads/monthly_2024_07/viber_image_2024-07-07_17-16-18-838.jpg.660d1aa5b8c62d5b50b8e6612afe0062.jpg
+
+07-topping.jpg | Topping D10s · 2.03 V RMS · FFT 100 mV/div
+https://www.diyaudio.com/community/attachments/topping-20khz-24bit-96k-sinus-jpg.1079622/
+
+08-ad1865.jpg | Pavouk AD1865 · 2.20 V RMS · FFT 500 mV/div
+https://www.diyaudio.com/community/attachments/ad1865-20khz-24-96-sinus-jpg.1079623/
+
+09-pavouk.jpg | Pavouk AD1865 · 10 kHz, 24/96 · 50 µs/div
+https://www.diyaudio.com/community/attachments/pavouk-10khz-24-96-fft-jpg.1180556/
+
+10-pcm63.jpg | PCM63 · 20 kHz, 24/192 · 20 µs/div
+https://www.diyaudio.com/community/attachments/pcm63-20k-24b-192k-jpg.1180557/
+
+11-dddac.jpg | DDDAC1794 · capacitor output · 1.15 V RMS
+https://www.diyaudio.com/community/attachments/dddac-1794-20khz-sin-jpg.1079637/
+
+12-cinemag.jpg | DDDAC1794 · Cinemag 600:600 Ω · 2.10 V RMS
+https://www.diyaudio.com/community/attachments/dddac-20khz-sin-trafo-jpg.1079639/
+
+13-metal.jpg | Before machining the front panel
+https://www.hi-files.com/forum/uploads/monthly_2024_08/Pavouk1M.jpg.62fe5c93fae09249360cb325ab9738ca.jpg
+
+14-metal.jpg | Inside the metal enclosure in August
+https://www.hi-files.com/forum/uploads/monthly_2024_08/Pavouk2M.jpg.393da86e801596a8c74b25f0e4a6b66d.jpg
+
+15-metal.jpg | USB, RCA outputs and mains inlet
+https://www.hi-files.com/forum/uploads/monthly_2024_08/Pavouk3M.jpg.1def1961bb6bf08d3971b281c1fd983d.jpg
+
+16-metal.jpg | Finished front panel, 3 September
+https://www.hi-files.com/forum/uploads/monthly_2024_09/IMG_20240903_195825_copy_1113x623.jpg.39564e57c7e4cd00ac5f403fe9f49ad8.jpg
+
+17-metal.jpg | Looking in from the front
+https://www.hi-files.com/forum/uploads/monthly_2024_09/IMG_20240903_180521_copy_1432x1125.jpg.198989f2faee6e6fe09b3d00f094ce1e.jpg
+
+18-metal.jpg | Looking in from the back
+https://www.hi-files.com/forum/uploads/monthly_2024_09/IMG_20240903_180503_copy_1499x1123.jpg.b88e816dee2ff6fd85b922034411de08.jpg
+
+19-metal.jpg | The output board seen from the side
+https://www.hi-files.com/forum/uploads/monthly_2024_09/IMG_20240903_180512_copy_645x411.jpg.e73483b7c0474c0371d818b3e8639562.jpg
+
+20-metal.jpg | Top view of the finished Pavouk
+https://www.hi-files.com/forum/uploads/monthly_2024_09/IMG_20240903_180407_copy_1248x1664.jpg.204002bbe7643b01ca9e2c8451dc9f43.jpg
+
+21-metal.jpg | On my WHAMMY, 5 September
+https://www.hi-files.com/forum/uploads/monthly_2024_09/dac.jpg.ddf252ba518967e1827842209af93071.jpg
+
+22-fosi.jpg | Between a Fosi V3 and the WHAMMY, 31 October
+https://www.hi-files.com/forum/uploads/monthly_2024_10/kolicno.jpg.2e107eb9ec1af69a1e698499869e635d.jpg
+
+https://www.diyaudio.com/community/threads/dac-ad1862-almost-tht-i2s-input-nos-r-2r.354078/post-7092199
+
+https://www.diyaudio.com/community/threads/dac-ad1862-almost-tht-i2s-input-nos-r-2r.354078/post-7368936
+
+https://www.diyaudio.com/community/threads/dac-ad1862-almost-tht-i2s-input-nos-r-2r.354078/post-7092243
+
+https://www.diyaudio.com/community/threads/dac-ad1862-almost-tht-i2s-input-nos-r-2r.354078/post-7092250

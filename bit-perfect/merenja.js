@@ -1,0 +1,35 @@
+(() => {
+ 'use strict';
+ const figure=document.getElementById('grafikon');
+ if(!figure)return;
+ const by=id=>document.getElementById(id);
+ const counts=[945, 3577, 1036, 426, 184, 66, 19, 3, 3, 3, 0, 0, 0, 0, 0, 4, 4, 3, 0, 2, 4, 2, 2, 3];
+ const total=counts.reduce((a,b)=>a+b,0);
+ const ranges=Array.from(figure.querySelectorAll('[data-hz]'));
+ const fmt=(n,k=0)=>n.toFixed(k).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+ let hz=48000;
+ const render=()=>{
+   const us=Number(by('limit-us').value);
+   const t=us+' µs';
+   const n=counts.slice(0,us+1).reduce((a,b)=>a+b,0);
+   const p=n*100/total;
+   const f=us*hz/10000;
+   const rate=String(hz/1000).replace('.',',')+' kHz';
+   by('limval').textContent=t;by('dt').textContent=t;
+   by('limit-us').setAttribute('aria-valuetext',t);
+   by('within').textContent=fmt(n);by('above').textContent=fmt(total-n);
+   by('within-t').textContent='do '+t;by('above-t').textContent='preko '+t;
+   by('within-bar').style.width=p+'%';
+   by('share').textContent='U '+fmt(p,2)+'% od '+fmt(total)+' slučajeva nit je dobila procesor u ovom roku.';
+   by('air').textContent=fmt(Math.round(us*34.3+1e-8)/100,2)+' mm';
+   by('period').textContent='Sledeći uzorak · '+fmt(1e6/hz,2)+' µs';
+   by('sample-bar').style.width=Math.min(100,f)+'%';
+   by('scale-text').textContent='Na '+rate+' tih '+t+' iznosi '+fmt(f,Number.isInteger(f)?0:2)+'% razmaka između dva uzorka istog kanala.'+(f>100?' Interval je kraći od izabranog vremena.':'');
+   for(const b of ranges)b.setAttribute('aria-pressed',String(Number(b.dataset.hz)===hz));
+ };
+ by('limit-us').addEventListener('input',render);
+ by('p99-reset').addEventListener('click',()=>{by('limit-us').value='5';hz=48000;render()});
+ for(const b of ranges)b.addEventListener('click',()=>{hz=Number(b.dataset.hz);render()});
+ render();
+ for(const b of figure.querySelectorAll('[data-enable]'))b.hidden=false;
+})();

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://linux.diyaudio.rs/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/bit-perfect/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/bit-perfect/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/bit-perfect/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/bit-perfect/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/dac/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/dac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/dac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/dac/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/audio/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/zvuk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/audio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/zvuk/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/bit-perfect/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/bit-perfect/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/bit-perfect/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/bit-perfect/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/dac/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/dac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/dac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/dac/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/development/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/razvoj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/razvoj/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/download/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/preuzimanje/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/preuzimanje/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/gallery/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/galerija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/gallery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/galerija/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/hardware/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/hardver/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/hardver/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/history/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/istorijat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/istorijat/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/installation/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/instalacija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/installation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/instalacija/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/support/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/podrska/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/podrska/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/en/system/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/sistem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/system/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/sistem/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/galerija/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/galerija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/gallery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/galerija/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/hardver/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/hardver/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/hardver/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/instalacija/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/instalacija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/installation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/instalacija/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/istorijat/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/istorijat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/istorijat/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/podrska/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/podrska/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/podrska/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/preuzimanje/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/preuzimanje/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/preuzimanje/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/razvoj/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/razvoj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/razvoj/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/sistem/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/sistem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/system/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/sistem/"/>
+  </url>
+  <url>
+    <loc>https://linux.diyaudio.rs/zvuk/</loc>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://linux.diyaudio.rs/zvuk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linux.diyaudio.rs/en/audio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linux.diyaudio.rs/zvuk/"/>
+  </url>
+</urlset>

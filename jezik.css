@@ -1,0 +1,12 @@
+.lang{display:inline-flex;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:3px;align-items:center;flex:none;gap:2px}
+.lang a{display:inline-flex;align-items:center;justify-content:center;line-height:1;min-height:31px;min-width:43px;padding:0 7px;letter-spacing:.035em;border-radius:5px;font-size:12px;font-weight:700;color:var(--muted);text-decoration:none}
+.lang a[aria-current]{background:var(--accent-dark);color:var(--accent)}
+.lang a:hover,.lang a:focus-visible{color:var(--text);text-decoration:underline}
+.headerline>.brand{margin-right:auto}
+@media(max-width:980px){.headerline{flex-wrap:wrap;gap:10px}.header-actions{order:3;width:100%}.header-actions .search{flex:auto;min-width:0}.header-actions .search input{width:100%}.lang a{min-height:36px}}
+@media(max-width:480px){.headerline>.brand{font-size:15px;gap:6px}.headerline>.brand img{width:34px;height:34px}.headerline>.brand small{display:none}.lang a{min-width:40px;padding:0 5px}}
+@media(max-width:360px){.headerline>.brand{font-size:13px}.headerline>.brand img{width:28px;height:28px}.lang a{min-width:36px;font-size:11px}.headerline{gap:7px}}
+:lang(en) .doc-body thead th{overflow-wrap:anywhere}
+:lang(en) .measure .story{gap:.4rem 1rem}
+:lang(en) .measure .story .cap{max-width:100%}
+@media(max-width:480px){.measure .story .cap{flex-basis:100%}}

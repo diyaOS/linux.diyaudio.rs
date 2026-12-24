@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html data-theme="dark" lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#0a1118" name="theme-color"/>
+<meta content="no-referrer" name="referrer"/>
+<title>When something goes wrong | diyaudio.rs Linux</title>
+<meta content="We use the diyAudio.rs Linux OS forum thread for questions, suggestions, news and test results." name="description"/>
+<meta content="Mikorist" name="author"/>
+<link href="https://linux.diyaudio.rs/en/support/" rel="canonical"/>
+<link href="/ikona.png" rel="icon" type="image/png"/>
+<script>try{if(localStorage.getItem("diyaudio-linux-tema")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
+<noscript><style>.theme-toggle,.search{display:none}</style></noscript>
+<link href="/style.css?v=r54ap1" rel="stylesheet"/>
+<script defer="" src="/en/pretraga.js?v=r54ap1"></script>
+<script defer="" src="/en/site.js?v=r54top1"></script><link href="https://linux.diyaudio.rs/podrska/" hreflang="sr-Latn" rel="alternate"/><link href="https://linux.diyaudio.rs/en/support/" hreflang="en" rel="alternate"/><link href="https://linux.diyaudio.rs/podrska/" hreflang="x-default" rel="alternate"/><link href="/jezik.css?v=1" rel="stylesheet"/><script defer="" src="/jezik.js?v=1"></script><style>.doc-body p.izvor,.gallery p.izvor{font-size:.875rem;line-height:1.8;margin:.55rem 0 1.35rem;color:var(--muted)}.izvor a{display:inline-block;white-space:nowrap}.gallery>p{max-width:78ch}.doc-body blockquote{max-width:72ch}</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<div class="headerline"><a class="brand" href="/en/"><img alt="" height="44" src="/media/znak.webp" width="44"/><span>diyaudio.rs Linux <small>x86_64</small></span></a><div aria-label="Language" class="lang" role="group"><a aria-label="Srpski" href="/podrska/" hreflang="sr-Latn" lang="sr-Latn" title="Srpski">SRP</a><a aria-current="page" aria-label="English" href="/en/support/" hreflang="en" lang="en" title="English">ENG</a></div>
+<div class="header-actions">
+<div class="search" role="search"><input aria-controls="results" aria-label="Search the site" autocomplete="off" id="q" placeholder="Search" type="search"/><div aria-live="polite" hidden="" id="results"></div></div>
+<button aria-label="Change theme" class="theme-toggle" id="theme" title="Change theme" type="button">◐</button>
+<a class="forum-link" href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum <span aria-hidden="true">↗</span></a>
+<a class="forum-link github-link" href="https://github.com/diyaOS/diyaudio-linux">GitHub <span aria-hidden="true">↗</span></a>
+</div></div>
+<button aria-controls="site-nav" aria-expanded="false" class="nav-toggle" hidden="" id="nav-toggle" type="button"><span aria-hidden="true">☰</span> Menu</button>
+<nav aria-label="Main menu" id="site-nav"><a href="/en/">Home</a><a href="/en/history/">History</a><a href="/en/system/">System</a><a href="/en/audio/">Audio &amp; video</a><a href="/en/hardware/">Hardware</a><a href="/en/gallery/">Gallery</a><a href="/en/installation/">Installation</a><a href="/en/download/">Download</a><a href="/en/development/">Development &amp; AI</a><a aria-current="page" href="/en/support/">Support</a></nav></div></header><main class="wrap" id="main" tabindex="-1"><header class="page-intro"><p class="kicker">Support / diyAudio.rs</p><h1>When something goes wrong</h1><p class="lead">We use the diyAudio.rs Linux OS forum thread for questions, suggestions, news and test results.</p></header><div class="doc-body">
+<details class="doc-toc"><summary>On this page</summary><ol><li><a href="#greska">Leave the error message on the screen</a></li><li><a href="#poruka">What to write</a></li><li><a href="#grub-stao">It got to 95 percent</a></li><li><a href="#komande">If you have a terminal open</a></li><li><a href="#mreza-nuc">The NUC won’t connect</a></li><li><a href="#zajednice">More Linux discussions in Serbian</a></li><li><a href="#novosti">Where to continue the discussion</a></li></ol></details>
+<div class="actions"><a class="button" href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/" hreflang="sr" title="Original in Serbian">Open the forum thread <span aria-hidden="true">↗</span></a></div>
+<h2 id="greska">Leave the error message on the screen</h2>
+<p>People usually click OK first and then ask me what the message said. That's why Conky and Flameshot are on the desktop.</p>
+<ol>
+<li>Move the window so Conky's system information is visible alongside the message. It helps to see your computer model, kernel and what the system was doing at the time.</li>
+<li>Press <kbd>Print</kbd> or <kbd>Shift</kbd> + <kbd>Print</kbd>. If your keyboard lacks that key, click the Flameshot icon near the clock or run <code>flameshot gui</code>.</li>
+<li>Select just the relevant part of the screen. Exclude IP addresses, usernames, serial numbers, private paths and anything visible in other windows.</li>
+<li>Use <kbd>Ctrl</kbd> + <kbd>S</kbd> to save a PNG or <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy the screenshot. Look it over once more before attaching it to your message.</li>
+</ol>
+<h3 id="ekran">Why keep Conky on a music PC?</h3><p>I also keep Conky on the desktop to read the <strong>Local IP</strong> line. Then I can <a href="/en/audio/#telefon">control the player from my phone</a> and switch off the monitor. Hide the addresses before posting a screenshot on the forum.</p>
+<p>In March 2023 Srecko suggested a second edition for a dedicated player. No desktop, not even the processes monitoring the machine. If the computer were here I could just sit down and look. But it was at Srecko’s place.</p>
+<p>That’s why I still like a screenshot with the error and the system information next to it. If only a small area matters, select it in Flameshot. Have a look at what’s visible behind the window before you post it.</p>
+<p class="source-note izvor">diyAudio.rs · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=439819&amp;do=findComment" hreflang="sr" title="Srecko · 2023-03-13">Srecko&nbsp;#284</a> · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=439820&amp;do=findComment" hreflang="sr" title="Mikorist · 2023-03-13">Mikorist&nbsp;#285</a></p>
+<h2 id="poruka">What to write</h2>
+<p>Tell us which ISO you're using, what you booted from, your computer model and the output you selected. The most useful information is the sequence of events. A report might read like this.</p>
+<blockquote><p>I boot from USB and play music through my USB DAC. I switch VLC to HDMI and watch a movie. When I play the same album again, the DAC is silent. After a reboot it works again.</p></blockquote>
+<p>Add your DAC or graphics model and say whether the same thing happens after installation. Mention if the problem appears only after switching USB ports.</p>
+<h2 id="grub-stao">It got to 95 percent</h2>
+<p>In March 2023 Srecko got 95 percent of the way through installing on a Lenovo. GRUB was where it stopped. The next day he remembered leaving that particular machine in Legacy mode after trying SnakeOil. Switching to UEFI got that installation through.</p>
+<p class="source-note izvor">diyAudio.rs · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=439751&amp;do=findComment" hreflang="sr" title="Srecko · 2023-03-12">Srecko&nbsp;#260</a> · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=439808&amp;do=findComment" hreflang="sr" title="Srecko · 2023-03-13">Srecko&nbsp;#275</a></p>
+<p>Two and a half years later x1gor got stuck at GRUB after installation, on the first reboot. USB worked. He replaced his M.2 drive with a SATA SSD and the system booted. In the same thread I reported booting from M.2 in Legacy mode.</p>
+<p class="source-note izvor">diyAudio.rs · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=470686&amp;do=findComment" hreflang="sr" title="x1gor · 2025-10-14">x1gor&nbsp;#749</a> · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=470805&amp;do=findComment" hreflang="sr" title="x1gor · 2025-10-21">x1gor&nbsp;#751</a> · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=470806&amp;do=findComment" hreflang="sr" title="Mikorist · 2025-10-21">Mikorist&nbsp;#752</a></p>
+<p>If both reports had just said “GRUB problem”, we’d still be swapping drives. For R5.4, tell us whether the installer stopped or the first boot from disk failed. Include the boot menu entry you used for the USB stick. <a href="/en/gallery/#pokretanje">The gallery shows both boot paths.</a></p>
+<h2 id="komande">If you have a terminal open</h2>
+<pre><code>uname -r
+lspci -nnk | grep -A 3 -Ei 'VGA|3D|Display|Audio'
+lsusb
+aplay -l
+wpctl status</code></pre>
+<p>The first line shows which kernel is actually running. The remaining commands help identify the driver, USB device, ALSA detection and selected PipeWire output. Post only the relevant part and remove personal information.</p>
+<h2 id="mreza-nuc">The NUC won’t connect</h2>
+<p>In May 2023 Green had already run Roon ROCK, Daphile and Ubuntu on his NUC. With my Linux he couldn’t get on the LAN. We started by checking whether the system could see the Ethernet adapter and whether the connection was active. A week later he reported success.</p>
+<p>I wish we’d written down which step fixed it. If you get stuck there, include the controller model and what changed after your last test. I might be the one who needs it next time.</p>
+<p class="source-note izvor">diyAudio.rs · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=443995&amp;do=findComment" hreflang="sr" title="Green · 2023-05-23">Green&nbsp;#541</a> · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=443999&amp;do=findComment" hreflang="sr" title="Mikorist · 2023-05-23">Mikorist&nbsp;#543</a> · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=444400&amp;do=findComment" hreflang="sr" title="Green · 2023-05-30">Green&nbsp;#548</a></p>
+<h2 id="zajednice">More Linux discussions in Serbian</h2>
+<p>For an older laptop, I’d start by seeing what others have tried on similar hardware. The <a href="https://forum.benchmark.rs/threads/koji-distro-probati.370869/">Benchmark thread</a> has been running for years. <a href="https://foss.rs/index.php">FOSS Srbija</a> and <a href="https://www.mycity.rs/Linux/">MyCity Linux</a> have discussions by distribution. For a conversation around an actual table, <a href="https://lugons.org/">LUGoNS</a> lists meetups in Novi Sad.</p>
+<p>For our ISO, please keep the question and its eventual answer together in our own thread, with the release number.</p>
+<h2 id="novosti">Where to continue the discussion</h2>
+<p>The same thread contains old configurations and recent tests. If you solve the problem, please explain how. The next person usually lands on the post that says “fixed it”.</p>
+<p><a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/" hreflang="sr" title="Original in Serbian">diyAudio.rs Linux OS forum thread <span aria-hidden="true">↗</span></a></p>
+</div></main><footer><div class="wrap">
+<div class="footer-grid"><div><a class="brand" href="/en/"><img alt="" height="44" src="/media/znak.webp" width="44"/><span>diyaudio.rs Linux <small>x86_64</small></span></a><p>Linux for music and movies.<br/>Created by Mikorist.</p></div>
+<div><h3>Distribution</h3><a href="/en/history/">History</a><a href="/en/system/">System</a><a href="/en/audio/">Audio &amp; video</a><a href="/en/bit-perfect/">Bit-perfect playback &amp; measurements</a><a href="/en/dac/">DAC and research</a><a href="/en/hardware/">Hardware</a></div>
+<div><h3>Getting started</h3><a href="/en/gallery/">Gallery</a><a href="/en/installation/">Installation</a><a href="/en/download/">Download</a></div>
+<div><h3>Community</h3><a href="/en/development/">Development &amp; AI</a><a href="/en/support/">Support</a><a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum <span aria-hidden="true">↗</span></a><a href="https://github.com/diyaOS/diyaudio-linux">GitHub <span aria-hidden="true">↗</span></a><a href="https://mikorist.com/zasto-sam-napravio-svoj-linux-za-audio/">Mikorist's blog <span aria-hidden="true">↗</span></a></div>
+</div>
+<div class="footer-bottom"><span>linux.diyaudio.rs · Mikorist</span><span>R5.4 · <a href="/en/download/">Release status</a></span></div>
+</div></footer>
+<button class="back-to-top" type="button" aria-label="Back to top" title="Back to top" hidden>
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11l7-7 7 7M12 4v16"/></svg>
+</button>
+<dialog aria-labelledby="vista-title" id="vista">
+<div class="bar"><strong id="vista-title">Screenshot</strong><div class="tools">
+<button aria-label="Previous screenshot" id="prev" type="button">←</button><button aria-label="Next screenshot" id="next" type="button">→</button>
+<button autofocus="" id="close" type="button">Close</button></div></div><img alt="" id="vista-img"/></dialog></body></html>
