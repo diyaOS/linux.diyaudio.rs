@@ -13,7 +13,7 @@
 <script>try{if(localStorage.getItem("diyaudio-linux-tema")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
 <noscript><style>.theme-toggle,.search{display:none}</style></noscript>
 <link href="/style.css?v=r54ap1" rel="stylesheet"/>
-<script defer="" src="/pretraga.js?v=r54p2076"></script>
+<script defer="" src="/pretraga.js?v=r54mcp20261224"></script>
 <script defer="" src="/site.js?v=r54top1"></script><link href="https://linux.diyaudio.rs/2076/" hreflang="sr-Latn" rel="alternate"/><link href="https://linux.diyaudio.rs/en/2076/" hreflang="en" rel="alternate"/><link href="https://linux.diyaudio.rs/2076/" hreflang="x-default" rel="alternate"/><link href="/jezik.css?v=1" rel="stylesheet"/><script defer="" src="/jezik.js?v=1"></script><style>.doc-body p.izvor,.gallery p.izvor{font-size:.875rem;line-height:1.8;margin:.55rem 0 1.35rem;color:var(--muted)}.izvor a{display:inline-block;white-space:nowrap}.gallery>p{max-width:78ch}.doc-body blockquote{max-width:72ch}</style><style>.doc-body.letter{max-width:76ch}.letter pre{white-space:pre-wrap;overflow-wrap:anywhere}.letter .actions{margin-top:32px}.letter .doc-toc{margin-top:26px}.letter blockquote p{margin:0}</style></head>
 <body><a class="skip" href="#main">Pređi na sadržaj</a>
 <header class="site-header"><div class="wrap">
@@ -37,8 +37,8 @@
 <p>Na stolu mi je Dell OptiPlex 3050 Micro, veličine manje kutije za keks. Tih, brz, završava posao. Iz njega USB ide na Amanero, pa u <a href="/dac/">DAC koji mi je napravio NIXIE</a>. Kad pustim album i sednem, pesmu mogu da promenim telefonom. Monitor sam ugasio.</p>
 <p>E sad, probaj da mi „optimizuješ“ Linux tako što ćeš da pogasiš sve što radi u pozadini. Pre nego što mi pošalješ izveštaj koliko si memorije oslobodio, sedi na moje mesto i prebaci na drugu pesmu.</p>
 <h2 id="r54">Ako hoćeš da vratiš baš R5.4</h2>
-<p>Sajt sam <a href="https://github.com/diyaOS/linux.diyaudio.rs">ostavio i na GitHubu</a>. Tamo su i slike i pretraga. U <a href="https://github.com/diyaOS/diyaudio-linux">drugom repozitorijumu</a> su skripte i dokumentacija. <strong>Ko sad ovo čita, neka uz klon sačuva i sva tri fajla <a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.4">izdanja r5.4</a>.</strong> Običan <code>git clone</code> ih ne preuzima kao priloge izdanja.</p>
-<p>U <code>diya-root-mx25.tar.zst</code> je već podešen sistem. U <code>diya-boot-template.iso</code> je ono što ga podiže sa fleša. Treći fajl je <code>r5.4.sha256</code>. Njegovu kopiju imaš u klonu kao <code>manifests/r5.4.sha256</code>. Sačuvaj i radnu virtuelnu mašinu sa <a href="/preuzimanje/#git">alatima za izradu</a>. Lako je napisati „instaliraj paket“ dok postoji odakle. Ako ti fale i snimak sistema i njegova rezervna kopija, iz samih skripti nećeš dobiti R5.4.</p>
+<p>Sajt sam <a href="https://github.com/diyaOS/linux.diyaudio.rs">ostavio i na GitHubu</a>. Tamo su i slike i pretraga. U <a href="https://github.com/diyaOS/diyaudio-linux">drugom repozitorijumu</a> su skripte i dokumentacija. <strong>Ko sad ovo čita, neka uz klon sačuva i ova tri fajla <a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.4">izdanja r5.4</a>.</strong> Običan <code>git clone</code> ih ne preuzima kao priloge izdanja.</p>
+<p>U <code>diya-root-mx25-mcp.tar.zst</code> je već podešen sistem. U <code>diya-boot-template.iso</code> je ono što ga podiže sa fleša. Treći fajl je <code>r5.4-mcp.sha256</code>. Njegovu kopiju imaš u klonu kao <code>manifests/r5.4.sha256</code>. Sačuvaj i radnu virtuelnu mašinu sa <a href="/preuzimanje/#git">alatima za izradu</a>. Lako je napisati „instaliraj paket“ dok postoji odakle. Ako ti fale i snimak sistema i njegova rezervna kopija, iz samih skripti nećeš dobiti R5.4.</p>
 <p>Ovako smo to radili na Debianu 13 ili MX-u 25. Običan korisnik sa pravom na <code>sudo</code>, bar 20 GB slobodno na ext4. Ako je mreža dostupna, u praznom direktorijumu uzmi skripte baš iz tog vremena.</p>
 <pre tabindex="0"><code>git clone --branch r5.4 --depth 1 https://github.com/diyaOS/diyaudio-linux.git r54
 cd r54</code></pre>
@@ -48,7 +48,7 @@ cd r54</code></pre>
 <pre tabindex="0"><code>./setup_root.sh r5.4
 LC_ALL=C ./build.sh
 (cd output &amp;&amp; sha256sum -c diya.iso.sha256)</code></pre>
-<p>Posle svake komande proveri da li je prošla. Skripta sama traži <code>sudo</code> da vrati vlasnike i dozvole. Dobiješ <code>output/diya.iso</code>. Ako hoćeš svaki bajt originala, <a href="/preuzimanje/">sačuvaj i gotov ISO</a>. Pri ponovnoj izradi dobili smo drugu sumu. Sadržaj svih redovnih fajlova u SquashFS-u se poklopio, a vremena izmene 12 direktorijuma su se razlikovala.</p>
+<p>Posle svake komande proveri da li je prošla. Skripta sama traži <code>sudo</code> da vrati vlasnike i dozvole. Dobiješ <code>output/diya.iso</code>. Ako hoćeš svaki bajt originala, <a href="/preuzimanje/">sačuvaj i gotov ISO</a>. Pri ponovnoj izradi prvobitnog R5.4 dobili smo drugu sumu. Sadržaj svih redovnih fajlova u SquashFS-u se poklopio, a vremena izmene 12 direktorijuma su se razlikovala.</p>
 <p>U QEMU-u podigni prvo jednu, pa kad je ugasiš, drugu Live sesiju.</p>
 <pre tabindex="0"><code>./test_qemu.sh bios --offline
 ./test_qemu.sh uefi --offline</code></pre>

@@ -13,7 +13,7 @@
 <script>try{if(localStorage.getItem("diyaudio-linux-tema")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
 <noscript><style>.theme-toggle,.search{display:none}</style></noscript>
 <link href="/style.css?v=r54ap1" rel="stylesheet"/>
-<script defer="" src="/en/pretraga.js?v=r54p2076"></script>
+<script defer="" src="/en/pretraga.js?v=r54mcp20261224"></script>
 <script defer="" src="/en/site.js?v=r54top1"></script><link href="https://linux.diyaudio.rs/2076/" hreflang="sr-Latn" rel="alternate"/><link href="https://linux.diyaudio.rs/en/2076/" hreflang="en" rel="alternate"/><link href="https://linux.diyaudio.rs/2076/" hreflang="x-default" rel="alternate"/><link href="/jezik.css?v=1" rel="stylesheet"/><script defer="" src="/jezik.js?v=1"></script><style>.doc-body p.izvor,.gallery p.izvor{font-size:.875rem;line-height:1.8;margin:.55rem 0 1.35rem;color:var(--muted)}.izvor a{display:inline-block;white-space:nowrap}.gallery>p{max-width:78ch}.doc-body blockquote{max-width:72ch}</style><style>.doc-body.letter{max-width:76ch}.letter pre{white-space:pre-wrap;overflow-wrap:anywhere}.letter .actions{margin-top:32px}.letter .doc-toc{margin-top:26px}.letter blockquote p{margin:0}</style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
@@ -37,8 +37,8 @@
 <p>On my desk there's a Dell OptiPlex 3050 Micro about the size of a small biscuit tin. Quiet, quick, does the job. USB goes to an Amanero board and from there to <a href="/en/dac/">the DAC NIXIE built for me</a>. Once I've put an album on and sat down, I can skip a track from my phone. The monitor's off.</p>
 <p>Now try “optimising” my Linux by killing everything that runs in the background. Before you send me a report on how much memory you've freed up, come and sit in my chair and put the next track on.</p>
 <h2 id="r54">If you want R5.4 as it was</h2>
-<p>I left <a href="https://github.com/diyaOS/linux.diyaudio.rs">a copy of the website on GitHub</a>, pictures, search and all. The scripts and documentation are in <a href="https://github.com/diyaOS/diyaudio-linux">the other repository</a>. <strong>If you're reading this now, save all three <a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.4">r5.4 release files</a> alongside the clone.</strong> A plain <code>git clone</code> doesn't fetch release attachments.</p>
-<p>The configured system is in <code>diya-root-mx25.tar.zst</code>. The bits that boot it from USB are in <code>diya-boot-template.iso</code>. The third file is <code>r5.4.sha256</code>. There's a copy in the repository under <code>manifests/r5.4.sha256</code>. Keep a working virtual machine with <a href="/en/download/#git">the build tools</a> installed, too. It's easy to say “install this package” while there's still somewhere to get it from. If the system snapshot and all its backups are gone, the scripts alone cannot bring R5.4 back.</p>
+<p>I left <a href="https://github.com/diyaOS/linux.diyaudio.rs">a copy of the website on GitHub</a>, pictures, search and all. The scripts and documentation are in <a href="https://github.com/diyaOS/diyaudio-linux">the other repository</a>. <strong>If you're reading this now, save these three <a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.4">r5.4 release files</a> alongside the clone.</strong> A plain <code>git clone</code> doesn't fetch release attachments.</p>
+<p>The configured system is in <code>diya-root-mx25-mcp.tar.zst</code>. The bits that boot it from USB are in <code>diya-boot-template.iso</code>. The third file is <code>r5.4-mcp.sha256</code>. There's a copy in the repository under <code>manifests/r5.4.sha256</code>. Keep a working virtual machine with <a href="/en/download/#git">the build tools</a> installed, too. It's easy to say “install this package” while there's still somewhere to get it from. If the system snapshot and all its backups are gone, the scripts alone cannot bring R5.4 back.</p>
 <p>We used Debian 13 or MX 25, a regular account with <code>sudo</code> access and at least 20 GB free on ext4. If you're online, start in an empty directory and get the scripts as they were at the time.</p>
 <pre tabindex="0"><code>git clone --branch r5.4 --depth 1 https://github.com/diyaOS/diyaudio-linux.git r54
 cd r54</code></pre>
@@ -48,7 +48,7 @@ cd r54</code></pre>
 <pre tabindex="0"><code>./setup_root.sh r5.4
 LC_ALL=C ./build.sh
 (cd output &amp;&amp; sha256sum -c diya.iso.sha256)</code></pre>
-<p>Check that each command succeeds before going on. The script asks for <code>sudo</code> itself to restore ownership and permissions. You get <code>output/diya.iso</code>. If you want every byte of the original, <a href="/en/download/">keep the finished ISO too</a>. Our rebuild had a different checksum. The contents of every regular file in SquashFS matched. The modification times of 12 directories differed.</p>
+<p>Check that each command succeeds before going on. The script asks for <code>sudo</code> itself to restore ownership and permissions. You get <code>output/diya.iso</code>. If you want every byte of the original, <a href="/en/download/">keep the finished ISO too</a>. Our rebuild of the original R5.4 had a different checksum. The contents of every regular file in SquashFS matched. The modification times of 12 directories differed.</p>
 <p>Boot one live session in QEMU, shut it down, then boot the other.</p>
 <pre tabindex="0"><code>./test_qemu.sh bios --offline
 ./test_qemu.sh uefi --offline</code></pre>

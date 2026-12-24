@@ -13,7 +13,7 @@
 <script>try{if(localStorage.getItem("diyaudio-linux-tema")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
 <noscript><style>.theme-toggle,.search{display:none}</style></noscript>
 <link href="/style.css?v=r54ap1" rel="stylesheet"/>
-<script defer="" src="/en/pretraga.js?v=r54p2076"></script>
+<script defer="" src="/en/pretraga.js?v=r54mcp20261224"></script>
 <script defer="" src="/en/site.js?v=r54top1"></script><link href="https://linux.diyaudio.rs/preuzimanje/" hreflang="sr-Latn" rel="alternate"/><link href="https://linux.diyaudio.rs/en/download/" hreflang="en" rel="alternate"/><link href="https://linux.diyaudio.rs/preuzimanje/" hreflang="x-default" rel="alternate"/><link href="/jezik.css?v=1" rel="stylesheet"/><script defer="" src="/jezik.js?v=1"></script><style>.doc-body p.izvor,.gallery p.izvor{font-size:.875rem;line-height:1.8;margin:.55rem 0 1.35rem;color:var(--muted)}.izvor a{display:inline-block;white-space:nowrap}.gallery>p{max-width:78ch}.doc-body blockquote{max-width:72ch}</style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
@@ -27,13 +27,13 @@
 <button aria-controls="site-nav" aria-expanded="false" class="nav-toggle" hidden="" id="nav-toggle" type="button"><span aria-hidden="true">☰</span> Menu</button>
 <nav aria-label="Main menu" id="site-nav"><a href="/en/">Home</a><a href="/en/history/">History</a><a href="/en/system/">System</a><a href="/en/audio/">Audio &amp; video</a><a href="/en/hardware/">Hardware</a><a href="/en/gallery/">Gallery</a><a href="/en/installation/">Installation</a><a aria-current="page" href="/en/download/">Download</a><a href="/en/development/">Development &amp; AI</a><a href="/en/support/">Support</a></nav></div></header><main class="wrap" id="main" tabindex="-1"><header class="page-intro"><p class="kicker">ISO / x86_64</p><h1>Download</h1><p class="lead">The filename and Google Drive address stay the same. Every new diya.iso has its own MD5 and SHA256 checksums.</p></header><div class="doc-body">
 <div id="izdanje">
-<p class="kicker">R5.4 · ISO built 23 December 2026 · GitHub release 24 December 2026</p>
+<p class="kicker">R5.4 · ISO with MCP refresh, 24 December 2026 · GitHub release 24 December 2026</p>
 <div class="actions"><a class="button" href="https://drive.google.com/file/d/14fCpKDDwaYW9FMTdBL4Veb6XSttrpHS-/view?usp=share_link">diya.iso · Google Drive <span aria-hidden="true">↗</span></a><a class="button secondary" href="#git">Build your own ISO</a><a class="button secondary" href="#usb">How do I put it on USB? <span aria-hidden="true">↓</span></a></div>
 <p><strong>diya.iso</strong> · 1.51 GiB (1,625,030,656 bytes) · <a href="#provera">How do I verify the file?</a></p>
 <p><strong>Drive ISO MD5</strong></p>
-<pre><code id="md5">27e64130392b17b77d6a521f8a08e3b2</code></pre>
+<pre><code id="md5">bafffa0f597b38d64557938665752c70</code></pre>
 <p><strong>Drive ISO SHA256</strong></p>
-<pre><code id="sha256">1bb18ad48a21bd7288b69dabe5d0e185946fe1b70bfe4bd3da28364a564a5d4c</code></pre>
+<pre><code id="sha256">5130e906314b48ecec680ea8f1506004747bd0820b902ca11003989bb8fb6731</code></pre>
 </div>
 <h3 id="prvi-usb">Can I keep Windows?</h3>
 <p>In October 2010 someone sent me that question about Ubuntu. I started a thread so others could read the answer. I was going through the different ways of installing it when Zen Mod asked why the fellow needed to install it at all. The next day I added how I used GRUB4DOS to try several systems from one stick.</p>
@@ -47,7 +47,7 @@ sudo apt install bash ca-certificates coreutils curl diffutils gawk git python3 
 cd diyaudio-linux
 ./setup_root.sh r5.4
 ./build.sh</code></pre>
-<p>The clone includes <code>manifests/r5.4.sha256</code>. Setup downloads the root filesystem and boot template, totalling 1,722,611,472 bytes, and verifies both SHA256 checksums. If <code>sudo</code> asks for your password, enter it locally in the terminal. Setup uses <code>sudo</code> to restore the original owners and permissions.</p><h3 id="lokalni-iso">Verify the local image</h3><p>The result is <code>output/diya.iso</code>. Stay in the <code>diyaudio-linux</code> directory and check both local checksums. Both checks should report success, for example “diya.iso: OK” in English. The SHA256 and MD5 on the download page apply only to the ready-made Drive ISO. A local build can have a different size and different checksums.</p><pre><code>(cd output &amp;&amp; sha256sum -c diya.iso.sha256 &amp;&amp; md5sum -c diya.iso.md5)</code></pre>
+<p>The clone includes <code>manifests/r5.4.sha256</code>. Setup downloads the root filesystem and boot template, totalling 1,728,709,380 bytes, and verifies both SHA256 checksums. If <code>sudo</code> asks for your password, enter it locally in the terminal. Setup uses <code>sudo</code> to restore the original owners and permissions.</p><h3 id="lokalni-iso">Verify the local image</h3><p>The result is <code>output/diya.iso</code>. Stay in the <code>diyaudio-linux</code> directory and check both local checksums. Both checks should report success, for example “diya.iso: OK” in English. The SHA256 and MD5 on the download page apply only to the ready-made Drive ISO. A local build can have a different size and different checksums.</p><pre><code>(cd output &amp;&amp; sha256sum -c diya.iso.sha256 &amp;&amp; md5sum -c diya.iso.md5)</code></pre>
 <h3 id="qemu">Graphical test in QEMU</h3><p>For a graphical test, install all three packages. <code>qemu-system-x86</code> runs the virtual machine, <code>qemu-system-gui</code> provides the window and <code>ovmf</code> supplies UEFI firmware. Skip this step if you only want to build the ISO.</p><pre><code>sudo apt install qemu-system-x86 qemu-system-gui ovmf</code></pre>
 <p>Start the BIOS test first. Once Xfce appears, shut down the guest from its menu before starting UEFI. Each test uses 4 GiB of RAM and four virtual CPUs. The <code>--offline</code> option disables networking. The script boots a live session without an installation disk.</p><pre><code>./test_qemu.sh bios --offline
 ./test_qemu.sh uefi --offline</code></pre>
@@ -77,7 +77,7 @@ Get-FileHash -Algorithm SHA256 ".\diya.iso"</code></pre>
 <p class="source-note izvor">diyAudio.rs · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=461107&amp;do=findComment" hreflang="sr" title="mutayu · 2024-09-05">mutayu&nbsp;#652</a> · <a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/?comment=461108&amp;do=findComment" hreflang="sr" title="Mikorist · 2024-09-05">Mikorist&nbsp;#653</a></p>
 <p>That’s why I ask for the checksum as well as the date. For a Drive download, compare yours with <a href="/en/download/#provera">the published ISO checksum</a>. If you built the image yourself, tell us which release you used. Your build has <a href="/en/download/#lokalni-iso">its own checksum</a>.</p>
 <h2 id="r5">Which version is on Drive?</h2>
-<p id="probe">The final R5.4 passed integrity checks, English and Serbian Live tests and the author’s installation on the reference Dell. The checksums above identify that exact ISO. The earlier R5.1 audio measurements remain measurements of that system.</p>
+<p id="probe">R5.4 with the MCP refresh passed integrity checks, BIOS and UEFI Live tests in QEMU and the author’s installation on the reference Dell. The checksums above identify that exact ISO. The earlier R5.1 audio measurements remain measurements of that system.</p>
 <div class="actions"><a class="button" href="/en/installation/">From USB stick to disk <span aria-hidden="true">→</span></a><a class="button secondary" href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum thread <span aria-hidden="true">↗</span></a></div>
 </div></main><footer><div class="wrap">
 <div class="footer-grid"><div><a class="brand" href="/en/"><img alt="" height="44" src="/media/znak.webp" width="44"/><span>diyaudio.rs Linux <small>x86_64</small></span></a><p>Linux for music and movies.<br/>Created by Mikorist.</p></div>
