@@ -2,7 +2,7 @@
 
 # diyaudio.rs Linux
 
-[Website](https://linux.diyaudio.rs/en/) · [Download the ISO](https://linux.diyaudio.rs/en/download/) · [Build the system](https://github.com/diyaOS/diyaudio-linux) · [R5.4 release](https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.4)
+[Website](https://linux.diyaudio.rs/en/) · [Download the ISO](https://linux.diyaudio.rs/en/download/) · [Build the system](https://github.com/diyaOS/diyaudio-linux) · [R5.5 release](https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.5)
 
 This is a public copy of [linux.diyaudio.rs](https://linux.diyaudio.rs/en/). All 13 sections are available in Serbian and English. Switch languages to read the same section in the other language.
 
