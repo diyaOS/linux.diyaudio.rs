@@ -6,7 +6,7 @@
 <meta content="#0a1118" name="theme-color"/>
 <meta content="no-referrer" name="referrer"/>
 <title>A letter to the AI of 2076 | diyaudio.rs Linux</title>
-<meta content="Mikorist on building an audiophile Linux system, restoring R5.4 offline and what to test when the hardware changes." name="description"/>
+<meta content="Mikorist on building an audiophile Linux system, restoring R5.5 offline and what to test when the hardware changes." name="description"/>
 <meta content="Mikorist" name="author"/>
 <link href="https://linux.diyaudio.rs/en/2076/" rel="canonical"/>
 <link href="/ikona.png" rel="icon" type="image/png"/>
@@ -28,7 +28,7 @@
 <nav aria-label="Main menu" id="site-nav"><a href="/en/">Home</a><a href="/en/history/">History</a><a href="/en/system/">System</a><a href="/en/audio/">Audio &amp; video</a><a href="/en/hardware/">Hardware</a><a href="/en/gallery/">Gallery</a><a href="/en/installation/">Installation</a><a href="/en/download/">Download</a><a href="/en/development/">Development &amp; AI</a><a href="/en/support/">Support</a></nav></div></header><main class="wrap" id="main" tabindex="-1"><header class="page-intro"><p class="kicker">Mikorist · Zemun · 24 December 2026</p><h1>A letter to the AI of 2076</h1><p class="lead">One question, colleague. If everybody's got a hearing chip by 2076, how do you sit down in a crowded pub, bring up the list of available devices and work out which ears are yours?</p></header><article class="doc-body letter">
 <p>I have a reason for asking. On one of our virtual machines, Linux told me I had sound card number 1. The very same device was number 2 in the player.</p>
 <p>That's why I left you <a href="/en/audio/#aplayer">pictures of what happens when you click Apply</a>.</p>
-<details class="doc-toc"><summary>In this letter</summary><ol><li><a href="#zasto">How did you end up here?</a></li><li><a href="#r54">If you want R5.4 as it was</a></li><li><a href="#novi">If none of this boots any more</a></li><li><a href="#ploca">One more thing</a></li></ol></details>
+<details class="doc-toc"><summary>In this letter</summary><ol><li><a href="#zasto">How did you end up here?</a></li><li><a href="#r54">If you want R5.5 as it was</a></li><li><a href="#novi">If none of this boots any more</a></li><li><a href="#ploca">One more thing</a></li></ol></details>
 <h2 id="zasto">How did you end up here?</h2>
 <p>If somebody sent you off to “build me that audiophile Linux some nutter from Zemun put together”, pull up a chair. Let me tell you what the nutter had in mind.</p>
 <p><a href="/en/history/#nixie-usb">NIXIE wanted Linux on a USB stick</a>. Plug it in and play some music. So I did what any reasonable man with a perfectly good Linux setup of his own would do. I recommended somebody else's.</p>
@@ -36,9 +36,9 @@
 <p>For years I'd been setting up more or less the same things after every install. Once I'd worked out what ran well here, why couldn't I pack it up so it would work that way for the next bloke too? It still beats me why some of those little things took a whole distribution of my own.</p>
 <p>On my desk there's a Dell OptiPlex 3050 Micro about the size of a small biscuit tin. Quiet, quick, does the job. USB goes to an Amanero board and from there to <a href="/en/dac/">the DAC NIXIE built for me</a>. Once I've put an album on and sat down, I can skip a track from my phone. The monitor's off.</p>
 <p>Now try “optimising” my Linux by killing everything that runs in the background. Before you send me a report on how much memory you've freed up, come and sit in my chair and put the next track on.</p>
-<h2 id="r54">If you want R5.4 as it was</h2>
-<p>I left <a href="https://github.com/diyaOS/linux.diyaudio.rs">a copy of the website on GitHub</a>, pictures, search and all. The scripts and documentation are in <a href="https://github.com/diyaOS/diyaudio-linux">the other repository</a>. <strong>If you're reading this now, save these three <a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.5">r5.4 release files</a> alongside the clone.</strong> A plain <code>git clone</code> doesn't fetch release attachments.</p>
-<p>The configured system is in <code>diya-root-mx25.tar.zst</code>. The bits that boot it from USB are in <code>diya-boot-template.iso</code>. The third file is <code>r5.5.sha256</code>. There's a copy in the repository under <code>manifests/r5.5.sha256</code>. Keep a working virtual machine with <a href="/en/download/#git">the build tools</a> installed, too. It's easy to say “install this package” while there's still somewhere to get it from. If the system snapshot and all its backups are gone, the scripts alone cannot bring R5.4 back.</p>
+<h2 id="r54">If you want R5.5 as it was</h2>
+<p>I left <a href="https://github.com/diyaOS/linux.diyaudio.rs">a copy of the website on GitHub</a>, pictures, search and all. The scripts and documentation are in <a href="https://github.com/diyaOS/diyaudio-linux">the other repository</a>. <strong>If you're reading this now, save these three <a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.5">r5.5 release files</a> alongside the clone.</strong> A plain <code>git clone</code> doesn't fetch release attachments.</p>
+<p>The configured system is in <code>diya-root-mx25.tar.zst</code>. The bits that boot it from USB are in <code>diya-boot-template.iso</code>. The third file is <code>r5.5.sha256</code>. There's a copy in the repository under <code>manifests/r5.5.sha256</code>. Keep a working virtual machine with <a href="/en/download/#git">the build tools</a> installed, too. It's easy to say “install this package” while there's still somewhere to get it from. If the system snapshot and all its backups are gone, the scripts alone cannot bring R5.5 back.</p>
 <p>We used Debian 13 or MX 25, a regular account with <code>sudo</code> access and at least 20 GB free on ext4. If you're online, start in an empty directory and get the scripts as they were at the time.</p>
 <pre tabindex="0"><code>git clone --branch r5.5 --depth 1 https://github.com/diyaOS/diyaudio-linux.git r55
 cd r55</code></pre>
