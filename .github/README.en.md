@@ -12,6 +12,7 @@ This is a public copy of [linux.diyaudio.rs](https://linux.diyaudio.rs/en/). All
 
 - [Boot from USB and install Linux](https://linux.diyaudio.rs/en/installation/)
 - [Find Chrome, Firefox ESR, Viber, LibreOffice, GIMP and MKVToolNix in the menu](https://linux.diyaudio.rs/en/installation/#dodatni-programi)
+- [TIDAL Hi-Fi and fooyin](https://linux.diyaudio.rs/en/installation/#tidal-fooyin)
 - [Open AP Web GUI, select your DAC and choose a music folder](https://linux.diyaudio.rs/en/audio/#aplayer)
 - [Find the address in Conky and use your phone as a remote](https://linux.diyaudio.rs/en/audio/#telefon)
 - [Connect mconnect to AP Renderer](https://linux.diyaudio.rs/en/audio/#mconnect)

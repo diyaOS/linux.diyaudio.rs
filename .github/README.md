@@ -12,6 +12,7 @@ Ovde je javna kopija sajta [linux.diyaudio.rs](https://linux.diyaudio.rs/). Svih
 
 - [Pokretanje sa USB-a i instalacija](https://linux.diyaudio.rs/instalacija/)
 - [Gde su Chrome, Firefox ESR, Viber, LibreOffice, GIMP i MKVToolNix](https://linux.diyaudio.rs/instalacija/#dodatni-programi)
+- [TIDAL Hi-Fi i fooyin](https://linux.diyaudio.rs/instalacija/#tidal-fooyin)
 - [AP Web GUI, izbor DAC-a i fascikle sa muzikom](https://linux.diyaudio.rs/zvuk/#aplayer)
 - [Koju adresu sa Conky-ja upisati u telefon](https://linux.diyaudio.rs/zvuk/#telefon)
 - [Kako povezati mconnect i AP Renderer](https://linux.diyaudio.rs/zvuk/#mconnect)
