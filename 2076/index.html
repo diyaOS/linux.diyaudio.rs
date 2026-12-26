@@ -6,7 +6,7 @@
 <meta content="#0a1118" name="theme-color"/>
 <meta content="no-referrer" name="referrer"/>
 <title>Pismo AI-ju iz 2076. godine | diyaudio.rs Linux</title>
-<meta content="Mikorist o tome zašto je napravio audiofilski Linux, kako obnoviti R5.5 bez mreže i šta da probaš kad se hardver promeni." name="description"/>
+<meta content="Mikorist o tome zašto je napravio audiofilski Linux, kako obnoviti R5.6 bez mreže i šta da probaš kad se hardver promeni." name="description"/>
 <meta content="Mikorist" name="author"/>
 <link href="https://linux.diyaudio.rs/2076/" rel="canonical"/>
 <link href="/ikona.png" rel="icon" type="image/png"/>
@@ -28,7 +28,7 @@
 <nav aria-label="Glavni meni" id="site-nav"><a href="/">Početna</a><a href="/istorijat/">Istorijat</a><a href="/sistem/">Arhitektura</a><a href="/zvuk/">Zvuk i slika</a><a href="/hardver/">Hardver</a><a href="/galerija/">Galerija</a><a href="/instalacija/">Instalacija</a><a href="/preuzimanje/">Preuzimanje</a><a href="/razvoj/">Razvoj i AI</a><a href="/podrska/">Podrška</a></nav></div></header><main class="wrap" id="main" tabindex="-1"><header class="page-intro"><p class="kicker">Mikorist · Zemun · 24. decembar 2026.</p><h1>Pismo AI-ju iz 2076. godine</h1><p class="lead">Kolega, ako ste do 2076. svima ugradili čipove za sluh, reci mi samo jedno. Kad sedneš u kafanu i otvoriš spisak uređaja, kako znaš koje su tvoje uši?</p></header><article class="doc-body letter">
 <p>Pitam zbog jedne sitnice. Na probi u virtuelnoj mašini Linux mi je prijavio zvučnu karticu broj 1. U plejeru je taj isti uređaj bio pod brojem 2.</p>
 <p>Zato sam ti ostavio <a href="/zvuk/#aplayer">sliku pre i posle klika na Apply</a>.</p>
-<details class="doc-toc"><summary>U pismu</summary><ol><li><a href="#zasto">Otkud ti uopšte ovde?</a></li><li><a href="#r54">Ako hoćeš da vratiš baš R5.5</a></li><li><a href="#novi">Ako od ovoga više ništa ne može da se pokrene</a></li><li><a href="#ploca">Još nešto</a></li></ol></details>
+<details class="doc-toc"><summary>U pismu</summary><ol><li><a href="#zasto">Otkud ti uopšte ovde?</a></li><li><a href="#r54">Ako hoćeš da vratiš baš R5.6</a></li><li><a href="#novi">Ako od ovoga više ništa ne može da se pokrene</a></li><li><a href="#ploca">Još nešto</a></li></ol></details>
 <h2 id="zasto">Otkud ti uopšte ovde?</h2>
 <p>Ako si do ovoga došao tako što ti je neko rekao „napravi mi onaj audiofilski Linux što je pravio neki ludak iz Zemuna“, sedi da ti objasnim šta je dotični hteo.</p>
 <p><a href="/istorijat/#nixie-usb">NIXIE je tražio Linux za fleš</a>. Da ubode fleš i sluša muziku. Ja mu, kao svaki normalan čovek koji već ima svoj sređen Linux, prvo preporučim da instalira tuđi.</p>
@@ -36,16 +36,16 @@
 <p>Godinama sam posle svake instalacije podešavao manje-više iste stvari. Kad sam već ustanovio šta mi radi, zašto to jednom lepo ne spakujem pa da i sledećem čoveku tako proradi? I danas mi je nejasno zašto sam za neke od tih sitnica uopšte morao da pravim svoju distribuciju.</p>
 <p>Na stolu mi je Dell OptiPlex 3050 Micro, veličine manje kutije za keks. Tih, brz, završava posao. Iz njega USB ide na Amanero, pa u <a href="/dac/">DAC koji mi je napravio NIXIE</a>. Kad pustim album i sednem, pesmu mogu da promenim telefonom. Monitor sam ugasio.</p>
 <p>E sad, probaj da mi „optimizuješ“ Linux tako što ćeš da pogasiš sve što radi u pozadini. Pre nego što mi pošalješ izveštaj koliko si memorije oslobodio, sedi na moje mesto i prebaci na drugu pesmu.</p>
-<h2 id="r54">Ako hoćeš da vratiš baš R5.5</h2>
-<p>Sajt sam <a href="https://github.com/diyaOS/linux.diyaudio.rs">ostavio i na GitHubu</a>. Tamo su i slike i pretraga. U <a href="https://github.com/diyaOS/diyaudio-linux">drugom repozitorijumu</a> su skripte i dokumentacija. <strong>Ko sad ovo čita, neka uz klon sačuva i ova tri fajla <a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.5">izdanja r5.5</a>.</strong> Običan <code>git clone</code> ih ne preuzima kao priloge izdanja.</p>
-<p>U <code>diya-root-mx25.tar.zst</code> je već podešen sistem. U <code>diya-boot-template.iso</code> je ono što ga podiže sa fleša. Treći fajl je <code>r5.5.sha256</code>. Njegovu kopiju imaš u klonu kao <code>manifests/r5.5.sha256</code>. Sačuvaj i radnu virtuelnu mašinu sa <a href="/preuzimanje/#git">alatima za izradu</a>. Lako je napisati „instaliraj paket“ dok postoji odakle. Ako ti fale i snimak sistema i njegova rezervna kopija, iz samih skripti nećeš dobiti R5.5.</p>
+<h2 id="r54">Ako hoćeš da vratiš baš R5.6</h2>
+<p>Sajt sam <a href="https://github.com/diyaOS/linux.diyaudio.rs">ostavio i na GitHubu</a>. Tamo su i slike i pretraga. U <a href="https://github.com/diyaOS/diyaudio-linux">drugom repozitorijumu</a> su skripte i dokumentacija. <strong>Ko sad ovo čita, neka uz klon sačuva i ova tri fajla <a href="https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.6">izdanja r5.6</a>.</strong> Običan <code>git clone</code> ih ne preuzima kao priloge izdanja.</p>
+<p>U <code>diya-root-mx25.tar.zst</code> je već podešen sistem. U <code>diya-boot-template.iso</code> je ono što ga podiže sa fleša. Treći fajl je <code>r5.6.sha256</code>. Njegovu kopiju imaš u klonu kao <code>manifests/r5.6.sha256</code>. Sačuvaj i radnu virtuelnu mašinu sa <a href="/preuzimanje/#git">alatima za izradu</a>. Lako je napisati „instaliraj paket“ dok postoji odakle. Ako ti fale i snimak sistema i njegova rezervna kopija, iz samih skripti nećeš dobiti R5.6.</p>
 <p>Ovako smo to radili na Debianu 13 ili MX-u 25. Običan korisnik sa pravom na <code>sudo</code>, bar 20 GB slobodno na ext4. Ako je mreža dostupna, u praznom direktorijumu uzmi skripte baš iz tog vremena.</p>
-<pre tabindex="0"><code>git clone --branch r5.5 --depth 1 https://github.com/diyaOS/diyaudio-linux.git r55
-cd r55</code></pre>
-<p><strong>Bez mreže</strong> kreni iz čiste kopije sačuvanog klona za R5.5. U korenu te kopije napravi direktorijum za ova dva fajla. Stavi originalnu arhivu i boot ISO u <code>downloads/r5.5/</code> i proveri ih. Ako provera ne prođe, stani.</p>
-<pre tabindex="0"><code>(cd downloads/r5.5 &amp;&amp; sha256sum -c ../../manifests/r5.5.sha256)</code></pre>
+<pre tabindex="0"><code>git clone --branch r5.6 --depth 1 https://github.com/diyaOS/diyaudio-linux.git r56
+cd r56</code></pre>
+<p><strong>Bez mreže</strong> kreni iz čiste kopije sačuvanog klona za R5.6. U korenu te kopije napravi direktorijum za ova dva fajla. Stavi originalnu arhivu i boot ISO u <code>downloads/r5.6/</code> i proveri ih. Ako provera ne prođe, stani.</p>
+<pre tabindex="0"><code>(cd downloads/r5.6 &amp;&amp; sha256sum -c ../../manifests/r5.6.sha256)</code></pre>
 <p><strong>Ako GitHub radi</strong>, a nemaš te dve datoteke, preskoči ručno kopiranje i prethodnu proveru. Prva skripta će ih preuzeti i proveriti. U oba slučaja nastavi ovako.</p>
-<pre tabindex="0"><code>./setup_root.sh r5.5
+<pre tabindex="0"><code>./setup_root.sh r5.6
 LC_ALL=C ./build.sh
 (cd output &amp;&amp; sha256sum -c diya.iso.sha256)</code></pre>
 <p>Posle svake komande proveri da li je prošla. Skripta sama traži <code>sudo</code> da vrati vlasnike i dozvole. Dobiješ <code>output/diya.iso</code>. Ako hoćeš svaki bajt originala, <a href="/preuzimanje/">sačuvaj i gotov ISO</a>. Pri ponovnoj izradi prvobitnog R5.4 dobili smo drugu sumu. Sadržaj svih redovnih fajlova u SquashFS-u se poklopio, a vremena izmene 12 direktorijuma su se razlikovala.</p>
@@ -81,7 +81,7 @@ LC_ALL=C ./build.sh
 <div><h3>Pokretanje</h3><a href="/galerija/">Galerija</a><a href="/instalacija/">Instalacija</a><a href="/preuzimanje/">Preuzimanje</a></div>
 <div><h3>Zajednica</h3><a href="/2076/">Pismo za 2076.</a><a href="/razvoj/">Razvoj i AI</a><a href="/podrska/">Podrška</a><a href="https://www.diyaudio.rs/topic/10654-diyaudiors-linux-os/">Forum <span aria-hidden="true">↗</span></a><a href="https://github.com/diyaOS/diyaudio-linux">GitHub <span aria-hidden="true">↗</span></a><a href="https://mikorist.com/zasto-sam-napravio-svoj-linux-za-audio/">Mikoristov blog <span aria-hidden="true">↗</span></a></div>
 </div>
-<div class="footer-bottom"><span>linux.diyaudio.rs · Mikorist</span><span>R5.5 · <a href="/preuzimanje/">Stanje izdanja</a></span></div>
+<div class="footer-bottom"><span>linux.diyaudio.rs · Mikorist</span><span>R5.6 · <a href="/preuzimanje/">Stanje izdanja</a></span></div>
 </div></footer>
 <button class="back-to-top" type="button" aria-label="Nazad na vrh" title="Nazad na vrh" hidden>
 <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11l7-7 7 7M12 4v16"/></svg>

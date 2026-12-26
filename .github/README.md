@@ -2,7 +2,7 @@
 
 # diyaudio.rs Linux
 
-[Javni sajt](https://linux.diyaudio.rs/) · [Preuzmi ISO](https://linux.diyaudio.rs/preuzimanje/) · [Izrada sistema](https://github.com/diyaOS/diyaudio-linux) · [Izdanje R5.5](https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.5)
+[Javni sajt](https://linux.diyaudio.rs/) · [Preuzmi ISO](https://linux.diyaudio.rs/preuzimanje/) · [Izrada sistema](https://github.com/diyaOS/diyaudio-linux) · [Izdanje R5.6](https://github.com/diyaOS/diyaudio-linux/releases/tag/r5.6)
 
 Ovde je javna kopija sajta [linux.diyaudio.rs](https://linux.diyaudio.rs/). Svih 13 odeljaka možete da čitate na srpskom i engleskom. Kad promenite jezik, ostajete u istom odeljku.
 
